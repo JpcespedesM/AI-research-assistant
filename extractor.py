@@ -2,14 +2,9 @@ from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
 from typing import List, Literal, Optional
-import os
-from dotenv import load_dotenv
-
-load_dotenv()
 
 class Skill(BaseModel):
     name: str = Field(description="The name of the skill.")
-
 class Job(BaseModel):
     job_title: str = Field(description="The name of the job.")
     enterprise: str = Field(description="The enterprise to which the job belongs.")
