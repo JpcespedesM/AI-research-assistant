@@ -18,9 +18,6 @@ class Job(BaseModel):
     remote: Optional[bool] = Field(description="Whether the job is remote or not.", default=None)
     seniority: Literal["junior", "mid", "senior", "lead", "not_specified"] = Field(description="The seniority level of the job.")
 
-gemini_api_key = os.getenv("GEMINI_API_KEY")
-if gemini_api_key is None:
-    raise ValueError("GEMINI_API_KEY environment variable is not set.")
 
 retry_options = types.HttpRetryOptions(
     attempts=6,
@@ -29,12 +26,6 @@ retry_options = types.HttpRetryOptions(
     max_delay=30.0,
     jitter=1.0,
 )
-
-client = genai.Client(
-    api_key=gemini_api_key,
-    http_options=types.HttpOptions(retry_options=retry_options),
-)
-
 
 system_prompt = """
 You are a job posting information extraction system.
@@ -74,7 +65,12 @@ SKILL CLASSIFICATION:
 - Return only structured JSON. Do not include explanations or additional text.
 """
 
-def extract_job_info(job_description: str) -> Job:
+def extract_job_info(job_description: str, gemini_api_key: str) -> Job:
+    client = genai.Client(
+    api_key=gemini_api_key,
+    http_options=types.HttpOptions(retry_options=retry_options),
+)
+
     interaction = client.interactions.create(
         model="gemini-3.1-flash-lite",
         input=job_description,
