@@ -1,0 +1,23 @@
+{
+    "job_title": "not_specified",
+    "enterprise": "not_specified",
+    "required_skills": [
+        "SQL",
+        "ETL",
+        "ELT",
+        "Data pipelines",
+        "Databricks",
+        "Azure",
+        "Apache Spark",
+        "Delta Lake",
+        "Lakeflow Declarative Pipelines",
+        "Troubleshooting",
+        "Data validation",
+        "Data reconciliation",
+        "Technical documentation"
+    ],
+    "nice_to_have": [],
+    "remote": null,
+    "seniority": "not_specified"
+
+}

@@ -1,0 +1,36 @@
+{
+    "job_title": "Junior Software Engineer",
+    "enterprise": "BRG",
+    "required_skills": [
+        "Microsoft .NET",
+        "C#",
+        "PowerShell",
+        "Verbal communication skills",
+        "Written communication skills",
+        "Collaboration",
+        "Managing multiple priorities",
+        "Adaptability",
+        "Willingness to learn",
+        "Openness to feedback",
+        "Initiative",
+        "Teamwork"
+    ],
+    "nice_to_have": [
+        "AI-assisted development tools",
+        "APIs",
+        "SQL Server",
+        "REST",
+        "SOAP",
+        "JSON",
+        "XML",
+        "Full-stack web development",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Angular",
+        "Workday"
+    ],
+    "remote": null,
+    "seniority": "junior"
+
+}
