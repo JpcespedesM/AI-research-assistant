@@ -9,12 +9,12 @@ load_dotenv()
 
 class Skill(BaseModel):
     name: str = Field(description="The name of the skill.")
-    description: Optional[str] = Field(description="A brief description of the skill.")
 
 class Job(BaseModel):
     job_title: str = Field(description="The name of the job.")
     enterprise: str = Field(description="The enterprise to which the job belongs.")
-    skills: List[Skill] = Field( min_length=1, description="A list of skills required for the job.")
+    required_skills: List[Skill] = Field(description="A list of skills required for the job.")
+    nice_to_have: List[Skill] = Field(description="exclusively technologies, tools, or knowledge that the offer explicitly identifies as desirable, preferred, or an added advantage.", default_factory=list)
     remote: Optional[bool] = Field(description="Whether the job is remote or not.", default=None)
     seniority: Literal["junior", "mid", "senior", "lead", "not_specified"] = Field(description="The seniority level of the job.")
 
@@ -35,7 +35,44 @@ client = genai.Client(
     http_options=types.HttpOptions(retry_options=retry_options),
 )
 
-system_prompt = "Extract the job information from the text. If the information is not present, return not_specified for that field."
+
+system_prompt = """
+You are a job posting information extraction system.
+Extract information strictly from the provided job description.
+Never infer, assume, or invent information.
+
+SKILL CLASSIFICATION:
+
+1. REQUIRED SKILLS:
+- Extract technical skills, technologies, tools, frameworks, platforms, databases, and soft skills explicitly stated in requirements or qualifications sections.
+- Do not extract anything from responsibilities, duties, tasks, or role descriptions.
+
+2. NICE-TO-HAVE SKILLS:
+- Extract skills explicitly listed in sections such as "Nice to have", "Preferred", "A plus", or equivalent.
+- Include technical skills and soft skills only if they are explicitly listed in these sections.
+- If none are mentioned, return an empty list.
+
+3. EXCLUSIONS:
+- Do not include regulations, standards, certifications, academic degrees, years or types of experience, or sub-concepts such as functions, data structures, or packages.
+- Never extract skills from responsibilities, duties, or tasks.
+
+4. NORMALIZATION:
+- Include all alternatives when technologies are presented as alternatives (e.g. Python or Java).
+- For equivalent technologies or duplicate skills, keep only the first one mentioned.
+- Preserve the original terminology.
+- Do not add related skills that are not explicitly mentioned.
+
+5. JOB INFORMATION:
+- job_title and enterprise can be identified through indirect references.
+- seniority must be explicitly stated. Never infer it from years of experience or responsibilities.
+- remote must be true only when the offer explicitly states that the position is fully remote. Return false if explicitly not fully remote. return null if the information is not specified.
+
+6. MISSING INFORMATION:
+- If the offer does not contain identifiable requirements or qualifications sections, return an empty required_skills list.
+- If the offer does not contain an identifiable nice-to-have or equivalent section, return an empty nice_to_have list.
+- Use "not_specified" for missing job_title, enterprise, or seniority.
+- Return only structured JSON. Do not include explanations or additional text.
+"""
 
 for filename in os.listdir("samples"):
     if filename.endswith(".txt"):

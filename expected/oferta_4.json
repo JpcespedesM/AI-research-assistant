@@ -1,0 +1,41 @@
+{
+    "job_title": "Generative AI Engineer / AI Engineer",
+    "enterprise": "Nexacode",
+    "required_skills": [
+        "Python",
+        "JSON",
+        "REST APIs",
+        "LLMs",
+        "Prompt design",
+        "Tokens",
+        "Embeddings",
+        "Vector search",
+        "RAG",
+        "Git",
+        "GitHub",
+        "Testing",
+        "Debugging",
+        "LLM API integration",
+        "Document processing",
+        "Semantic search",
+        "Information extraction",
+        "Retrieval testing",
+        "AI output evaluation",
+        "Hallucinations",
+        "Prompt injection",
+        "Sensitive information protection",
+        "Code reviews",
+        "Technical documentation"
+    ],
+    "nice_to_have": [
+        "Tool calling",
+        "AI agents",
+        "FastAPI",
+        "Vector databases",
+        "Cloud platforms",
+        "Application deployment"
+    ],
+    "remote": true,
+    "seniority": "junior"
+
+}

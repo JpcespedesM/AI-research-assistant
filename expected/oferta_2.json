@@ -1,0 +1,30 @@
+{
+    "job_title": "Junior Software Engineer",
+    "enterprise": "Gini Talent",
+    "required_skills": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "C#",
+        "Databases",
+        "REST APIs",
+        "Git",
+        "Software development",
+        "Software testing",
+        "Troubleshooting",
+        "Code reviews",
+        "Analytical skills",
+        "Problem-solving skills",
+        "Communication skills",
+        "Teamwork",
+        "English"
+    ],
+    "nice_to_have": [
+        "Frontend development frameworks",
+        "Backend development frameworks",
+        "Cloud technologies"
+    ],
+    "remote": true,
+    "seniority": "junior"
+
+}
