@@ -14,7 +14,7 @@ class Job(BaseModel):
     job_title: str = Field(description="The name of the job.")
     enterprise: str = Field(description="The enterprise to which the job belongs.")
     required_skills: List[Skill] = Field(description="A list of skills required for the job.")
-    nice_to_have: List[Skill] = Field(description="exclusively technologies, tools, or knowledge that the offer explicitly identifies as desirable, preferred, or an added advantage.", default__factory=list)
+    nice_to_have: List[Skill] = Field(description="exclusively technologies, tools, or knowledge that the offer explicitly identifies as desirable, preferred, or an added advantage.", default_factory=list)
     remote: Optional[bool] = Field(description="Whether the job is remote or not.", default=None)
     seniority: Literal["junior", "mid", "senior", "lead", "not_specified"] = Field(description="The seniority level of the job.")
 
@@ -65,7 +65,7 @@ SKILL CLASSIFICATION:
 5. JOB INFORMATION:
 - job_title and enterprise can be identified through indirect references.
 - seniority must be explicitly stated. Never infer it from years of experience or responsibilities.
-- remote must be true only when the offer explicitly states that the position is fully remote. Return false if explicitly not fully remote.
+- remote must be true only when the offer explicitly states that the position is fully remote. Return false if explicitly not fully remote. return null if the information is not specified.
 
 6. MISSING INFORMATION:
 - If the offer does not contain identifiable requirements or qualifications sections, return an empty required_skills list.
