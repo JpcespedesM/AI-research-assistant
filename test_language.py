@@ -34,10 +34,11 @@ def test_counts_raw_output_before_canonicalization_and_dedup():
         "nice_to_have": [{"name": "Documentación técnica"}],
         "seniority": "not_specified",
     })
-    job, raw_skills = parse_response(output)
+    job, raw_skills, response = parse_response(output)
 
     assert [s.name for s in job.required_skills] == ["Data pipelines"]
     assert [s.name for s in job.nice_to_have] == ["Technical documentation"]
+    assert response == json.loads(output)
     assert spanish_metrics(raw_skills) == {
         "count": 2,
         "total": 3,

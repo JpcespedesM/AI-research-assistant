@@ -1,3 +1,4 @@
+import argparse
 import os
 from datetime import datetime
 from dotenv import load_dotenv
@@ -9,8 +10,18 @@ import time
 
 load_dotenv()
 
-def open_json_file(filename):
-    with open(f"expected/{filename}.json", "r", encoding="utf-8") as f:
+DATASETS = {
+    "dev": {"samples": "samples", "expected": "expected"},
+    "test": {"samples": "samples_test", "expected": "expected_tests"},
+}
+
+def parse_args():
+    parser = argparse.ArgumentParser(description="Evaluate the job extraction prompt on a dataset.")
+    parser.add_argument("--dataset", choices=DATASETS, required=True, help="job offers to evaluate")
+    return parser.parse_args()
+
+def open_json_file(directory, filename):
+    with open(f"{directory}/{filename}.json", "r", encoding="utf-8") as f:
         return json.load(f)
 
 def create_json_file(filename, data):
@@ -38,6 +49,9 @@ def compare_field(predicted, expected):
 def mean(values):
     return sum(values) / len(values) if values else None
 
+args = parse_args()
+dataset = DATASETS[args.dataset]
+
 gemini_api_key = os.getenv("GEMINI_API_KEY")
 if gemini_api_key is None:
     raise ValueError("GEMINI_API_KEY environment variable is not set.")
@@ -52,11 +66,11 @@ start_time = datetime.now()
 offers = {}
 first_call = True
 
-for filename in sorted(os.listdir("samples")):
+for filename in sorted(os.listdir(dataset["samples"])):
     if filename.endswith(".txt"):
         offer_name = filename[:-4]
-        prompt = open(f"samples/{filename}", "r", encoding="utf-8").read()
-        expected = open_json_file(offer_name)
+        prompt = open(f"{dataset['samples']}/{filename}", "r", encoding="utf-8").read()
+        expected = open_json_file(dataset["expected"], offer_name)
         expected_skills = expected["required_skills"]
 
         runs = []
@@ -65,7 +79,7 @@ for filename in sorted(os.listdir("samples")):
                 time.sleep(PAUSE_SECONDS)
             first_call = False
             try:
-                job_info, raw_skills = extract_job_info(prompt, gemini_api_key, system_prompt, used_model)
+                job_info, raw_skills, response = extract_job_info(prompt, gemini_api_key, system_prompt, used_model)
                 required_skills = [skill.name for skill in job_info.required_skills]
                 nice_to_have = [skill.name for skill in job_info.nice_to_have]
                 run = skills_metrics(required_skills, expected_skills)
@@ -75,6 +89,7 @@ for filename in sorted(os.listdir("samples")):
                     for field in ("job_title", "enterprise", "seniority", "remote")
                 }
                 run["spanish_skills"] = spanish_metrics(raw_skills)
+                run["response"] = response
                 runs.append(run)
                 print(f"{offer_name} run {run_number}/{RUNS_PER_OFFER}: f1={run['f1']:.2f} spanish={run['spanish_skills']['count']}")
             except Exception as e:
@@ -99,6 +114,7 @@ offer_means = [o["summary"]["f1_mean"] for o in offers.values() if o["summary"][
 
 results = {
     "metadata": {
+        "dataset": args.dataset,
         "prompt_version": prompt_version,
         "model": used_model,
         "runs_per_offer": RUNS_PER_OFFER,
@@ -114,7 +130,7 @@ results = {
     },
 }
 
-result_name = f"{prompt_version}_{start_time.strftime('%Y-%m-%d_%H-%M')}"
+result_name = f"{prompt_version}_{args.dataset}_{start_time.strftime('%Y-%m-%d_%H-%M')}"
 create_json_file(result_name, results)
 summary = results["summary"]
 print(f"Spanish skills before canonicalization: {summary['spanish_skills']}/{summary['raw_skills']} "

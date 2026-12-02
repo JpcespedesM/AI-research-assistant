@@ -41,8 +41,9 @@ retry_options = types.HttpRetryOptions(
 )
 
 
-def parse_response(output_text: str) -> Tuple[Job, List[str]]:
-    """Return the validated job and the skill names exactly as the model wrote them."""
+def parse_response(output_text: str) -> Tuple[Job, List[str], dict]:
+    """Return the validated job, the skill names exactly as the model wrote them
+    and the whole response before validation changed anything."""
     job = Job.model_validate_json(output_text)
     data = json.loads(output_text)
     raw_skills = [
@@ -50,10 +51,10 @@ def parse_response(output_text: str) -> Tuple[Job, List[str]]:
         for field in ("required_skills", "nice_to_have")
         for skill in data.get(field, [])
     ]
-    return job, raw_skills
+    return job, raw_skills, data
 
 
-def extract_job_info(job_description: str, gemini_api_key: str, system_prompt: str, used_model: str) -> Tuple[Job, List[str]]:
+def extract_job_info(job_description: str, gemini_api_key: str, system_prompt: str, used_model: str) -> Tuple[Job, List[str], dict]:
     client = genai.Client(
     api_key=gemini_api_key,
     http_options=types.HttpOptions(retry_options=retry_options),
