@@ -43,7 +43,7 @@ if gemini_api_key is None:
 
 prompt_version = "extract_v3"
 RUNS_PER_OFFER = 3
-PAUSE_SECONDS = 5  # pause between API calls to respect the free tier quota
+PAUSE_SECONDS = 5
 system_prompt = open(f"prompts/{prompt_version}.txt", "r", encoding="utf-8").read()
 used_model = "gemini-3.1-flash-lite"
 
