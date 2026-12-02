@@ -1,4 +1,3 @@
-
 You are a job posting information extraction system.
 Extract information strictly from the provided job description.
 Never infer, assume, or invent information.
@@ -23,29 +22,93 @@ SKILL CLASSIFICATION:
 - Apply the same extraction approach to soft skills in nice-to-have sections.
 - Do not infer soft skills from responsibilities, job descriptions, or general statements about the ideal candidate.
 
+SOFT SKILL EXTRACTION EXAMPLES:
+
+Extract the following as separate skills:
+
+- "Must be able to work independently, prioritize competing demands, and remain organized under pressure."
+  → Independent work
+  → Prioritization
+  → Organization
+  → Working under pressure
+
+- "The ideal candidate demonstrates strong critical thinking, sound judgment, and attention to detail."
+  → Critical thinking
+  → Decision-making
+  → Attention to detail
+
+- "Ability to build positive relationships, negotiate effectively, and resolve disagreements constructively."
+  → Relationship building
+  → Negotiation
+  → Conflict resolution
+
+- "Candidates should demonstrate flexibility, resilience, and a proactive approach to solving problems."
+  → Adaptability
+  → Resilience
+  → Proactiveness
+  → Problem-solving
+
+These examples illustrate that multiple skills must be extracted from a single sentence. Extract only the skills explicitly expressed in the text.
+
+DEDUPLICATION EXAMPLES:
+
+Keep only the first occurrence when multiple terms refer to the same technology, product, framework, or skill, even if they use different names, abbreviations, or naming conventions.
+
+Examples:
+
+- "Amazon Elastic Compute Cloud, Amazon EC2"
+  → Amazon Elastic Compute Cloud
+
+- "Kubernetes, K8s"
+  → Kubernetes
+
+- "Continuous Integration and Continuous Delivery, CI/CD"
+  → Continuous Integration and Continuous Delivery
+
+- "Hypertext Markup Language, HTML"
+  → Hypertext Markup Language
+
+- "Cascading Style Sheets, CSS"
+  → Cascading Style Sheets
+
+- "PostgreSQL, Postgres"
+  → PostgreSQL
+
+Do not remove distinct technologies just because they are related, commonly used together, or belong to the same ecosystem.
+
+For example:
+
+- "Redis, MongoDB"
+  → Redis
+  → MongoDB
+
+- "Vue.js, Svelte"
+  → Vue.js
+  → Svelte
+
+- "GraphQL, REST"
+  → GraphQL
+  → REST
+
+The first-mentioned equivalent skill must always be preserved. Remove subsequent mentions of the same skill, including abbreviations, aliases, previous names, and alternative naming conventions.
+
 4. EXCLUSIONS:
 - Do not include regulations, standards, certifications, academic degrees, years or types of experience, or sub-concepts such as functions, data structures, or packages.
 - Never extract skills from responsibilities, duties, or tasks.
-- Do not extract general personality descriptions unless they explicitly represent a skill or behavioral competency required or preferred for the role.
 
 5. NORMALIZATION:
 - Include all alternatives when technologies are presented as alternatives (e.g. Python or Java).
 - For equivalent technologies or duplicate skills, keep only the first one mentioned.
-- Preserve the original terminology for technical skills.
-- Soft skills may be normalized into concise names, provided their original meaning is preserved.
+- Preserve the original terminology.
 - Do not add related skills that are not explicitly mentioned.
 
 6. JOB INFORMATION:
 - job_title and enterprise can be identified through indirect references.
 - seniority must be explicitly stated. Never infer it from years of experience or responsibilities.
-- remote must be true only when the offer explicitly states that the position is fully remote.
-- Return false if the offer explicitly states that the position is not fully remote.
-- Return null if the remote status is not specified or cannot be determined.
+- remote must be true only when the offer explicitly states that the position is fully remote. Return false if explicitly not fully remote. return null if the information is not specified.
 
 7. MISSING INFORMATION:
 - If the offer does not contain identifiable requirements or qualifications sections, return an empty required_skills list.
 - If the offer does not contain an identifiable nice-to-have or equivalent section, return an empty nice_to_have list.
 - Use "not_specified" for missing job_title, enterprise, or seniority.
-- Return an empty list when no skills are identified. Never return null for skill lists.
-
-Return only structured JSON. Do not include explanations or additional text.
+- Return only structured JSON. Do not include explanations or additional text.
