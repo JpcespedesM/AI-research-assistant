@@ -1,0 +1,29 @@
+{
+    "true_positives": [
+        "sql",
+        "azure",
+        "etl/elt",
+        "databricks",
+        "troubleshooting",
+        "lakeflow declarative pipelines",
+        "apache spark",
+        "delta lake"
+    ],
+    "false_positives": [
+        "reconciliaci\u00f3n de datos",
+        "pipelines de datos",
+        "pyspark",
+        "resoluci\u00f3n de incidencias",
+        "validaci\u00f3n de datos",
+        "documentaci\u00f3n t\u00e9cnica"
+    ],
+    "false_negatives": [
+        "data pipelines",
+        "data validation",
+        "data reconciliation",
+        "technical documentation"
+    ],
+    "precision": 0.5714285714285714,
+    "recall": 0.6666666666666666,
+    "f1_score": 0.6153846153846154
+}

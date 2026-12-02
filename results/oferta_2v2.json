@@ -1,0 +1,25 @@
+{
+    "true_positives": [
+        "databases",
+        "teamwork",
+        "javascript",
+        "analytical skills",
+        "rest apis",
+        "english",
+        "git",
+        "java",
+        "c#",
+        "python"
+    ],
+    "false_positives": [
+        "communication",
+        "problem-solving"
+    ],
+    "false_negatives": [
+        "communication skills",
+        "problem-solving skills"
+    ],
+    "precision": 0.8333333333333334,
+    "recall": 0.8333333333333334,
+    "f1_score": 0.8333333333333334
+}
