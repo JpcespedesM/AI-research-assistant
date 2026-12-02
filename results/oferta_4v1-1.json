@@ -1,0 +1,33 @@
+{
+    "true_positives": [
+        "embeddings",
+        "rag",
+        "python",
+        "vector search",
+        "attention to detail",
+        "rest apis",
+        "git",
+        "collaboration",
+        "llms",
+        "tokens",
+        "github",
+        "prompt design"
+    ],
+    "false_positives": [
+        "problem-solving",
+        "communication"
+    ],
+    "false_negatives": [
+        "testing",
+        "willingness to learn",
+        "ability to explain technical ideas clearly",
+        "problem-solving skills",
+        "debugging",
+        "json",
+        "communication skills",
+        "curiosity"
+    ],
+    "precision": 0.8571428571428571,
+    "recall": 0.6,
+    "f1_score": 0.7058823529411765
+}
