@@ -1,10 +1,15 @@
+from synonyms import canonicalize
+
 def normalize_text(text):
     return text.lower().strip()
 
+def normalize_skill(name):
+    return normalize_text(canonicalize(name))
+
 def compare_skills(predicted, expected):
 
-    predicted_set = set(normalize_text(x) for x in predicted)
-    expected_set = set(normalize_text(x) for x in expected)
+    predicted_set = set(normalize_skill(x) for x in predicted)
+    expected_set = set(normalize_skill(x) for x in expected)
 
     true_positives = predicted_set.intersection(expected_set)
     false_positives = predicted_set.difference(expected_set)
