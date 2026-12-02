@@ -1,0 +1,17 @@
+{
+    "job_title": "Blockchain Developer",
+    "enterprise": "BairesDev",
+    "required_skills": [
+        "Smart contracts",
+        "Ethereum",
+        "Solidity",
+        "Node.js",
+        "Cryptography",
+        "Wallets",
+        "Decentralized application design",
+        "Advanced English"
+    ],
+    "nice_to_have": [],
+    "remote": true,
+    "seniority": "not_specified"
+}

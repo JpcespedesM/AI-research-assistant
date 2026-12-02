@@ -14,6 +14,8 @@
 - Alternatives ("X or Y") → Include all skills presented as alternatives to one another.
 - Variants of the same technology (Spark/PySpark, Delta Lake/Delta Tables) → Keep only the first one mentioned. If two skills are identified as equivalent, keep only the first one encountered.
 
+- Known synonyms → `synonyms.json` maps each variant to a canonical name, which takes precedence over the first mention. It is applied in code to both predicted and expected skills. Do not add equivalences that change meaning (e.g. "Conversational English" → "English", "Teamwork" → "Collaboration", "ETL" → "ETL/ELT").
+
 **If there are none:** `nice_to_have = []` (empty list, not null).
 
 ## seniority

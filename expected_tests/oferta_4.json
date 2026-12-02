@@ -1,0 +1,30 @@
+{
+    "job_title": "Aprendiz Universitario de TI",
+    "enterprise": "Dropi",
+    "required_skills": [
+        "Programming logic",
+        "Databases",
+        "SQL",
+        "Office tools",
+        "Collaboration tools",
+        "Willingness to learn",
+        "Working in dynamic environments",
+        "Results orientation",
+        "Curiosity",
+        "Organization",
+        "Attention to detail",
+        "Collaboration",
+        "Proactiveness",
+        "Sense of urgency",
+        "Communication",
+        "Adaptability"
+    ],
+    "nice_to_have": [
+        "Python",
+        "JavaScript",
+        "Java",
+        "Project management tools"
+    ],
+    "remote": null,
+    "seniority": "not_specified"
+}

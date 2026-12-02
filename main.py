@@ -3,6 +3,7 @@ from datetime import datetime
 from dotenv import load_dotenv
 from extractor import extract_job_info
 from eval import compare_skills, normalize_text
+from language import spanish_metrics
 import json
 import time
 
@@ -41,7 +42,7 @@ gemini_api_key = os.getenv("GEMINI_API_KEY")
 if gemini_api_key is None:
     raise ValueError("GEMINI_API_KEY environment variable is not set.")
 
-prompt_version = "extract_v3"
+prompt_version = "extract_v4"
 RUNS_PER_OFFER = 3
 PAUSE_SECONDS = 5
 system_prompt = open(f"prompts/{prompt_version}.txt", "r", encoding="utf-8").read()
@@ -64,7 +65,7 @@ for filename in sorted(os.listdir("samples")):
                 time.sleep(PAUSE_SECONDS)
             first_call = False
             try:
-                job_info = extract_job_info(prompt, gemini_api_key, system_prompt, used_model)
+                job_info, raw_skills = extract_job_info(prompt, gemini_api_key, system_prompt, used_model)
                 required_skills = [skill.name for skill in job_info.required_skills]
                 nice_to_have = [skill.name for skill in job_info.nice_to_have]
                 run = skills_metrics(required_skills, expected_skills)
@@ -73,8 +74,9 @@ for filename in sorted(os.listdir("samples")):
                     field: compare_field(getattr(job_info, field), expected[field])
                     for field in ("job_title", "enterprise", "seniority", "remote")
                 }
+                run["spanish_skills"] = spanish_metrics(raw_skills)
                 runs.append(run)
-                print(f"{offer_name} run {run_number}/{RUNS_PER_OFFER}: f1={run['f1']:.2f}")
+                print(f"{offer_name} run {run_number}/{RUNS_PER_OFFER}: f1={run['f1']:.2f} spanish={run['spanish_skills']['count']}")
             except Exception as e:
                 runs.append({"error": str(e)})
                 print(f"{offer_name} run {run_number}/{RUNS_PER_OFFER}: error: {e}")
@@ -87,6 +89,9 @@ for filename in sorted(os.listdir("samples")):
                 "f1_min": min(f1_values) if f1_values else None,
                 "f1_max": max(f1_values) if f1_values else None,
                 "failed_runs": len(runs) - len(f1_values),
+                "spanish_skills": sum(r["spanish_skills"]["count"] for r in runs if "error" not in r),
+                "raw_skills": sum(r["spanish_skills"]["total"] for r in runs if "error" not in r),
+                "runs_with_spanish": sum(r["spanish_skills"]["count"] > 0 for r in runs if "error" not in r),
             },
         }
 
@@ -102,10 +107,16 @@ results = {
     "offers": offers,
     "summary": {
         "f1_mean": mean(offer_means),
-        "failed_runs": sum(o["summary"]["failed_runs"] for o in offers.values()),
+        **{
+            key: sum(o["summary"][key] for o in offers.values())
+            for key in ("failed_runs", "spanish_skills", "raw_skills", "runs_with_spanish")
+        },
     },
 }
 
 result_name = f"{prompt_version}_{start_time.strftime('%Y-%m-%d_%H-%M')}"
 create_json_file(result_name, results)
+summary = results["summary"]
+print(f"Spanish skills before canonicalization: {summary['spanish_skills']}/{summary['raw_skills']} "
+      f"(in {summary['runs_with_spanish']} runs)")
 print(f"Results saved to results/{result_name}.json")

@@ -1,0 +1,910 @@
+{
+    "metadata": {
+        "prompt_version": "extract_v3",
+        "model": "gemini-3.1-flash-lite",
+        "runs_per_offer": 3,
+        "timestamp": "2026-12-02T13:44:03"
+    },
+    "offers": {
+        "oferta_1": {
+            "runs": [
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "agile methodologies",
+                        "pmi",
+                        "ux",
+                        "health sector knowledge"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "health sector knowledge",
+                        "pmi",
+                        "ux",
+                        "agile"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.2857142857142857,
+                    "recall": 0.5,
+                    "f1": 0.36363636363636365,
+                    "false_positives": [
+                        "system integration",
+                        "pmi",
+                        "ux",
+                        "healthcare industry knowledge",
+                        "agile"
+                    ],
+                    "false_negatives": [
+                        "systems integration",
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.48484848484848486,
+                "f1_min": 0.36363636363636365,
+                "f1_max": 0.5454545454545454,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 21,
+                "runs_with_spanish": 0
+            }
+        },
+        "oferta_2": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 0.75,
+                    "f1": 0.8571428571428571,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "statistics",
+                        "machine learning techniques",
+                        "algorithms"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 9,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 12,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 0.75,
+                    "f1": 0.8571428571428571,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "statistics",
+                        "machine learning techniques",
+                        "algorithms"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": false,
+                            "correct": false
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 9,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9047619047619048,
+                "f1_min": 0.8571428571428571,
+                "f1_max": 1.0,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 30,
+                "runs_with_spanish": 0
+            }
+        },
+        "oferta_3": {
+            "runs": [
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "smart contracts",
+                        "advanced english"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "smart contracts",
+                        "advanced english"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "smart contracts",
+                        "advanced english"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.8000000000000002,
+                "f1_min": 0.8,
+                "f1_max": 0.8,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 21,
+                "runs_with_spanish": 0
+            }
+        },
+        "oferta_4": {
+            "runs": [
+                {
+                    "precision": 0.08333333333333333,
+                    "recall": 0.0625,
+                    "f1": 0.07142857142857142,
+                    "false_positives": [
+                        "atenci\u00f3n al detalle",
+                        "organizaci\u00f3n",
+                        "sentido de urgencia",
+                        "curiosidad",
+                        "proactividad",
+                        "comunicaci\u00f3n clara",
+                        "l\u00f3gica de programaci\u00f3n",
+                        "trabajo colaborativo",
+                        "adaptabilidad",
+                        "aprendizaje continuo",
+                        "herramientas ofim\u00e1ticas"
+                    ],
+                    "false_negatives": [
+                        "working in dynamic environments",
+                        "communication",
+                        "collaboration tools",
+                        "programming logic",
+                        "databases",
+                        "curiosity",
+                        "sense of urgency",
+                        "adaptability",
+                        "willingness to learn",
+                        "results orientation",
+                        "attention to detail",
+                        "proactiveness",
+                        "collaboration",
+                        "organization",
+                        "office tools"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.6,
+                        "recall": 0.75,
+                        "f1": 0.6666666666666666,
+                        "false_positives": [
+                            "metodolog\u00edas \u00e1giles",
+                            "github"
+                        ],
+                        "false_negatives": [
+                            "project management tools"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 12,
+                        "total": 17,
+                        "skills": [
+                            "L\u00f3gica de programaci\u00f3n",
+                            "Herramientas ofim\u00e1ticas",
+                            "Curiosidad",
+                            "Aprendizaje continuo",
+                            "Organizaci\u00f3n",
+                            "Atenci\u00f3n al detalle",
+                            "Trabajo colaborativo",
+                            "Proactividad",
+                            "Sentido de urgencia",
+                            "Comunicaci\u00f3n clara",
+                            "Adaptabilidad",
+                            "Metodolog\u00edas \u00e1giles"
+                        ]
+                    }
+                },
+                {
+                    "precision": 0.07692307692307693,
+                    "recall": 0.0625,
+                    "f1": 0.06896551724137931,
+                    "false_positives": [
+                        "atenci\u00f3n al detalle",
+                        "organizaci\u00f3n",
+                        "sentido de urgencia",
+                        "curiosidad",
+                        "herramientas colaborativas",
+                        "proactividad",
+                        "comunicaci\u00f3n clara",
+                        "l\u00f3gica de programaci\u00f3n",
+                        "trabajo colaborativo",
+                        "adaptabilidad",
+                        "aprendizaje continuo",
+                        "herramientas ofim\u00e1ticas"
+                    ],
+                    "false_negatives": [
+                        "working in dynamic environments",
+                        "communication",
+                        "collaboration tools",
+                        "programming logic",
+                        "databases",
+                        "curiosity",
+                        "sense of urgency",
+                        "adaptability",
+                        "willingness to learn",
+                        "results orientation",
+                        "attention to detail",
+                        "proactiveness",
+                        "collaboration",
+                        "organization",
+                        "office tools"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.5,
+                        "recall": 0.75,
+                        "f1": 0.6,
+                        "false_positives": [
+                            "metodolog\u00edas \u00e1giles",
+                            "github",
+                            "herramientas de gesti\u00f3n de proyectos"
+                        ],
+                        "false_negatives": [
+                            "project management tools"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 14,
+                        "total": 19,
+                        "skills": [
+                            "L\u00f3gica de programaci\u00f3n",
+                            "Herramientas ofim\u00e1ticas",
+                            "Herramientas colaborativas",
+                            "Curiosidad",
+                            "Aprendizaje continuo",
+                            "Organizaci\u00f3n",
+                            "Atenci\u00f3n al detalle",
+                            "Trabajo colaborativo",
+                            "Proactividad",
+                            "Sentido de urgencia",
+                            "Comunicaci\u00f3n clara",
+                            "Adaptabilidad",
+                            "Metodolog\u00edas \u00e1giles",
+                            "Herramientas de gesti\u00f3n de proyectos"
+                        ]
+                    }
+                },
+                {
+                    "precision": 0.07692307692307693,
+                    "recall": 0.0625,
+                    "f1": 0.06896551724137931,
+                    "false_positives": [
+                        "atenci\u00f3n al detalle",
+                        "organizaci\u00f3n",
+                        "sentido de urgencia",
+                        "curiosidad",
+                        "herramientas colaborativas",
+                        "proactividad",
+                        "comunicaci\u00f3n clara",
+                        "l\u00f3gica de programaci\u00f3n",
+                        "trabajo colaborativo",
+                        "adaptabilidad",
+                        "aprendizaje continuo",
+                        "herramientas ofim\u00e1ticas"
+                    ],
+                    "false_negatives": [
+                        "working in dynamic environments",
+                        "communication",
+                        "collaboration tools",
+                        "programming logic",
+                        "databases",
+                        "curiosity",
+                        "sense of urgency",
+                        "adaptability",
+                        "willingness to learn",
+                        "results orientation",
+                        "attention to detail",
+                        "proactiveness",
+                        "collaboration",
+                        "organization",
+                        "office tools"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.5,
+                        "recall": 0.75,
+                        "f1": 0.6,
+                        "false_positives": [
+                            "metodolog\u00edas \u00e1giles",
+                            "github",
+                            "herramientas de gesti\u00f3n de proyectos"
+                        ],
+                        "false_negatives": [
+                            "project management tools"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 14,
+                        "total": 19,
+                        "skills": [
+                            "L\u00f3gica de programaci\u00f3n",
+                            "Herramientas ofim\u00e1ticas",
+                            "Herramientas colaborativas",
+                            "Curiosidad",
+                            "Aprendizaje continuo",
+                            "Organizaci\u00f3n",
+                            "Atenci\u00f3n al detalle",
+                            "Trabajo colaborativo",
+                            "Proactividad",
+                            "Sentido de urgencia",
+                            "Comunicaci\u00f3n clara",
+                            "Adaptabilidad",
+                            "Metodolog\u00edas \u00e1giles",
+                            "Herramientas de gesti\u00f3n de proyectos"
+                        ]
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.06978653530377668,
+                "f1_min": 0.06896551724137931,
+                "f1_max": 0.07142857142857142,
+                "failed_runs": 0,
+                "spanish_skills": 40,
+                "raw_skills": 55,
+                "runs_with_spanish": 3
+            }
+        },
+        "oferta_5": {
+            "runs": [
+                {
+                    "precision": 0.7777777777777778,
+                    "recall": 0.8235294117647058,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "positive mindset",
+                        "client goal alignment",
+                        "extreme ownership",
+                        "can-do attitude"
+                    ],
+                    "false_negatives": [
+                        "commitment",
+                        "positive attitude",
+                        "ownership"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8333333333333334,
+                    "recall": 0.8823529411764706,
+                    "f1": 0.8571428571428571,
+                    "false_positives": [
+                        "positive mindset",
+                        "extreme ownership",
+                        "can-do attitude"
+                    ],
+                    "false_negatives": [
+                        "positive attitude",
+                        "ownership"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8888888888888888,
+                    "recall": 0.9411764705882353,
+                    "f1": 0.9142857142857143,
+                    "false_positives": [
+                        "positive mindset",
+                        "can-do attitude"
+                    ],
+                    "false_negatives": [
+                        "positive attitude"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.8571428571428571,
+                "f1_min": 0.8,
+                "f1_max": 0.9142857142857143,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 57,
+                "runs_with_spanish": 0
+            }
+        }
+    },
+    "summary": {
+        "f1_mean": 0.6233079564114047,
+        "failed_runs": 0,
+        "spanish_skills": 40,
+        "raw_skills": 184,
+        "runs_with_spanish": 3
+    }
+}

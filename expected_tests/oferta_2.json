@@ -1,0 +1,21 @@
+{
+    "job_title": "Machine Learning Engineer",
+    "enterprise": "Cuesta Partners",
+    "required_skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "scikit-learn",
+        "Algorithms",
+        "Statistics",
+        "Machine learning techniques",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Problem-solving",
+        "Collaboration"
+    ],
+    "nice_to_have": [],
+    "remote": false,
+    "seniority": "not_specified"
+}

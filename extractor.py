@@ -1,10 +1,20 @@
+import json
+
 from google import genai
 from google.genai import types
-from pydantic import BaseModel, Field
-from typing import List, Literal, Optional
+from pydantic import BaseModel, Field, field_validator
+from typing import List, Literal, Optional, Tuple
+
+from synonyms import canonicalize
 
 class Skill(BaseModel):
     name: str = Field(description="The name of the skill.")
+
+    @field_validator("name")
+    @classmethod
+    def use_canonical_name(cls, value):
+        return canonicalize(value)
+
 class Job(BaseModel):
     job_title: str = Field(description="The name of the job.")
     enterprise: str = Field(description="The enterprise to which the job belongs.")
@@ -12,6 +22,14 @@ class Job(BaseModel):
     nice_to_have: List[Skill] = Field(description="exclusively technologies, tools, or knowledge that the offer explicitly identifies as desirable, preferred, or an added advantage.", default_factory=list)
     remote: Optional[bool] = Field(description="Whether the job is remote or not.", default=None)
     seniority: Literal["junior", "mid", "senior", "lead", "not_specified"] = Field(description="The seniority level of the job.")
+
+    @field_validator("required_skills", "nice_to_have")
+    @classmethod
+    def remove_duplicates(cls, skills):
+        unique = {}
+        for skill in skills:
+            unique.setdefault(skill.name.lower(), skill)
+        return list(unique.values())
 
 
 retry_options = types.HttpRetryOptions(
@@ -23,7 +41,19 @@ retry_options = types.HttpRetryOptions(
 )
 
 
-def extract_job_info(job_description: str, gemini_api_key: str, system_prompt: str, used_model: str) -> Job:
+def parse_response(output_text: str) -> Tuple[Job, List[str]]:
+    """Return the validated job and the skill names exactly as the model wrote them."""
+    job = Job.model_validate_json(output_text)
+    data = json.loads(output_text)
+    raw_skills = [
+        skill["name"]
+        for field in ("required_skills", "nice_to_have")
+        for skill in data.get(field, [])
+    ]
+    return job, raw_skills
+
+
+def extract_job_info(job_description: str, gemini_api_key: str, system_prompt: str, used_model: str) -> Tuple[Job, List[str]]:
     client = genai.Client(
     api_key=gemini_api_key,
     http_options=types.HttpOptions(retry_options=retry_options),
@@ -39,5 +69,4 @@ def extract_job_info(job_description: str, gemini_api_key: str, system_prompt: s
         },
         system_instruction=system_prompt,
     )
-    job = Job.model_validate_json(interaction.output_text)
-    return job
+    return parse_response(interaction.output_text)
