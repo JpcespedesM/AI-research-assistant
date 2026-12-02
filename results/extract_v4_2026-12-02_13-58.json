@@ -1,0 +1,801 @@
+{
+    "metadata": {
+        "prompt_version": "extract_v4",
+        "model": "gemini-3.1-flash-lite",
+        "runs_per_offer": 3,
+        "timestamp": "2026-12-02T13:58:57"
+    },
+    "offers": {
+        "oferta_1": {
+            "runs": [
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "agile methodologies",
+                        "pmi",
+                        "ux",
+                        "health sector knowledge"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "agile methodologies",
+                        "pmi",
+                        "ux",
+                        "health sector knowledge"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "agile methodologies",
+                        "pmi",
+                        "ux",
+                        "health sector knowledge"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.5454545454545454,
+                "f1_min": 0.5454545454545454,
+                "f1_max": 0.5454545454545454,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 21,
+                "runs_with_spanish": 0
+            }
+        },
+        "oferta_2": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 12,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 12,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 12,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 1.0,
+                "f1_min": 1.0,
+                "f1_max": 1.0,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 36,
+                "runs_with_spanish": 0
+            }
+        },
+        "oferta_3": {
+            "runs": [
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "advanced english",
+                        "smart contracts"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "advanced english",
+                        "smart contracts"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "advanced english",
+                        "smart contracts"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.8000000000000002,
+                "f1_min": 0.8,
+                "f1_max": 0.8,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 21,
+                "runs_with_spanish": 0
+            }
+        },
+        "oferta_4": {
+            "runs": [
+                {
+                    "precision": 0.7692307692307693,
+                    "recall": 0.625,
+                    "f1": 0.6896551724137931,
+                    "false_positives": [
+                        "continuous learning",
+                        "office software",
+                        "collaborative tools"
+                    ],
+                    "false_negatives": [
+                        "office tools",
+                        "working in dynamic environments",
+                        "databases",
+                        "collaboration tools",
+                        "results orientation",
+                        "willingness to learn"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.6666666666666666,
+                        "recall": 1.0,
+                        "f1": 0.8,
+                        "false_positives": [
+                            "github",
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.5714285714285714,
+                    "recall": 0.5,
+                    "f1": 0.5333333333333333,
+                    "false_positives": [
+                        "continuous learning",
+                        "teamwork",
+                        "clear communication",
+                        "learning agility",
+                        "office software",
+                        "collaborative tools"
+                    ],
+                    "false_negatives": [
+                        "office tools",
+                        "communication",
+                        "working in dynamic environments",
+                        "databases",
+                        "collaboration tools",
+                        "results orientation",
+                        "willingness to learn",
+                        "collaboration"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.6666666666666666,
+                        "recall": 1.0,
+                        "f1": 0.8,
+                        "false_positives": [
+                            "github",
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 20,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.6153846153846154,
+                    "recall": 0.5,
+                    "f1": 0.5517241379310345,
+                    "false_positives": [
+                        "continuous learning",
+                        "teamwork",
+                        "clear communication",
+                        "office software",
+                        "collaborative tools"
+                    ],
+                    "false_negatives": [
+                        "office tools",
+                        "communication",
+                        "working in dynamic environments",
+                        "databases",
+                        "collaboration tools",
+                        "results orientation",
+                        "willingness to learn",
+                        "collaboration"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.6666666666666666,
+                        "recall": 1.0,
+                        "f1": 0.8,
+                        "false_positives": [
+                            "github",
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.5915708812260537,
+                "f1_min": 0.5333333333333333,
+                "f1_max": 0.6896551724137931,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 58,
+                "runs_with_spanish": 0
+            }
+        },
+        "oferta_5": {
+            "runs": [
+                {
+                    "precision": 0.8888888888888888,
+                    "recall": 0.9411764705882353,
+                    "f1": 0.9142857142857143,
+                    "false_positives": [
+                        "can-do attitude",
+                        "positive mindset"
+                    ],
+                    "false_negatives": [
+                        "positive attitude"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8421052631578947,
+                    "recall": 0.9411764705882353,
+                    "f1": 0.8888888888888888,
+                    "false_positives": [
+                        "can-do attitude",
+                        "laravel 8",
+                        "positive mindset"
+                    ],
+                    "false_negatives": [
+                        "positive attitude"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 20,
+                        "skills": []
+                    }
+                },
+                {
+                    "precision": 0.8823529411764706,
+                    "recall": 0.8823529411764706,
+                    "f1": 0.8823529411764706,
+                    "false_positives": [
+                        "can-do attitude",
+                        "positive mindset"
+                    ],
+                    "false_negatives": [
+                        "positive attitude",
+                        "commitment"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 18,
+                        "skills": []
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.8951758481170246,
+                "f1_min": 0.8823529411764706,
+                "f1_max": 0.9142857142857143,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 57,
+                "runs_with_spanish": 0
+            }
+        }
+    },
+    "summary": {
+        "f1_mean": 0.7664402549595247,
+        "failed_runs": 0,
+        "spanish_skills": 0,
+        "raw_skills": 193,
+        "runs_with_spanish": 0
+    }
+}

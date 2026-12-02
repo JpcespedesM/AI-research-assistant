@@ -1,0 +1,28 @@
+{
+    "job_title": "not_specified",
+    "enterprise": "Bluelight Consulting",
+    "required_skills": [
+        "Laravel",
+        "Eloquent ORM",
+        "Laravel Authentication",
+        "Laravel Query Builder",
+        "Pest PHP",
+        "PHPUnit",
+        "Laravel Dusk",
+        "Playwright",
+        "Inertia.js",
+        "RESTful API",
+        "React",
+        "Vue.js",
+        "Laravel Livewire",
+        "Ownership",
+        "Commitment",
+        "Positive attitude",
+        "Attention to detail"
+    ],
+    "nice_to_have": [
+        "Tailwind CSS"
+    ],
+    "remote": true,
+    "seniority": "not_specified"
+}
