@@ -1,0 +1,28 @@
+{
+    "true_positives": [
+        "git",
+        "english",
+        "problem-solving skills",
+        "rest apis",
+        "communication skills",
+        "c#",
+        "java",
+        "databases",
+        "javascript",
+        "python",
+        "analytical skills"
+    ],
+    "false_positives": [
+        "teamwork skills"
+    ],
+    "false_negatives": [
+        "software development",
+        "teamwork",
+        "code reviews",
+        "troubleshooting",
+        "software testing"
+    ],
+    "precision": 0.9166666666666666,
+    "recall": 0.6875,
+    "f1_score": 0.7857142857142857
+}
