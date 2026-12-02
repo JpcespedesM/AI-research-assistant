@@ -3,8 +3,7 @@
     "enterprise": "not_specified",
     "required_skills": [
         "SQL",
-        "ETL",
-        "ELT",
+        "ETL/ELT",
         "Data pipelines",
         "Databricks",
         "Azure",
