@@ -1,8 +1,10 @@
 import os
+from datetime import datetime
 from dotenv import load_dotenv
 from extractor import extract_job_info
-from eval import compare_skills
+from eval import compare_skills, normalize_text
 import json
+import time
 
 load_dotenv()
 
@@ -11,27 +13,99 @@ def open_json_file(filename):
         return json.load(f)
 
 def create_json_file(filename, data):
+    os.makedirs("results", exist_ok=True)
     with open(f"results/{filename}.json", "w", encoding="utf-8") as f:
         json.dump(data, f, indent=4)
+
+def skills_metrics(predicted, expected):
+    compared = compare_skills(predicted, expected)
+    return {
+        "precision": compared["precision"],
+        "recall": compared["recall"],
+        "f1": compared["f1_score"],
+        "false_positives": compared["false_positives"],
+        "false_negatives": compared["false_negatives"],
+    }
+
+def compare_field(predicted, expected):
+    if isinstance(predicted, str) and isinstance(expected, str):
+        correct = normalize_text(predicted) == normalize_text(expected)
+    else:
+        correct = predicted == expected
+    return {"predicted": predicted, "expected": expected, "correct": correct}
+
+def mean(values):
+    return sum(values) / len(values) if values else None
 
 gemini_api_key = os.getenv("GEMINI_API_KEY")
 if gemini_api_key is None:
     raise ValueError("GEMINI_API_KEY environment variable is not set.")
 
-system_prompt = open("prompts/extract_v1.txt", "r", encoding="utf-8").read()
+prompt_version = "extract_v3"
+RUNS_PER_OFFER = 3
+PAUSE_SECONDS = 5  # pause between API calls to respect the free tier quota
+system_prompt = open(f"prompts/{prompt_version}.txt", "r", encoding="utf-8").read()
 used_model = "gemini-3.1-flash-lite"
 
-for filename in os.listdir("samples"):
+start_time = datetime.now()
+offers = {}
+first_call = True
+
+for filename in sorted(os.listdir("samples")):
     if filename.endswith(".txt"):
+        offer_name = filename[:-4]
         prompt = open(f"samples/{filename}", "r", encoding="utf-8").read()
-        try:
-            job_info = extract_job_info(prompt, gemini_api_key, system_prompt, used_model)
-            print(f"Extracted job from {filename}:")
-            print(job_info)
-            required_skills = [skill.name for skill in job_info.required_skills]
-            expected_skills = open_json_file(filename[:-4])["required_skills"]
-            compared_skills = compare_skills(required_skills, expected_skills)
-            print(f"Comparison results for {filename} saved to results/{filename[:-4]}.json")
-            create_json_file(filename[:-4], compared_skills)
-        except Exception as e:
-            print(f"Error extracting job from {filename}: {e}")
+        expected = open_json_file(offer_name)
+        expected_skills = expected["required_skills"]
+
+        runs = []
+        for run_number in range(1, RUNS_PER_OFFER + 1):
+            if not first_call:
+                time.sleep(PAUSE_SECONDS)
+            first_call = False
+            try:
+                job_info = extract_job_info(prompt, gemini_api_key, system_prompt, used_model)
+                required_skills = [skill.name for skill in job_info.required_skills]
+                nice_to_have = [skill.name for skill in job_info.nice_to_have]
+                run = skills_metrics(required_skills, expected_skills)
+                run["nice_to_have"] = skills_metrics(nice_to_have, expected["nice_to_have"])
+                run["fields"] = {
+                    field: compare_field(getattr(job_info, field), expected[field])
+                    for field in ("job_title", "enterprise", "seniority", "remote")
+                }
+                runs.append(run)
+                print(f"{offer_name} run {run_number}/{RUNS_PER_OFFER}: f1={run['f1']:.2f}")
+            except Exception as e:
+                runs.append({"error": str(e)})
+                print(f"{offer_name} run {run_number}/{RUNS_PER_OFFER}: error: {e}")
+
+        f1_values = [r["f1"] for r in runs if "error" not in r]
+        offers[offer_name] = {
+            "runs": runs,
+            "summary": {
+                "f1_mean": mean(f1_values),
+                "f1_min": min(f1_values) if f1_values else None,
+                "f1_max": max(f1_values) if f1_values else None,
+                "failed_runs": len(runs) - len(f1_values),
+            },
+        }
+
+offer_means = [o["summary"]["f1_mean"] for o in offers.values() if o["summary"]["f1_mean"] is not None]
+
+results = {
+    "metadata": {
+        "prompt_version": prompt_version,
+        "model": used_model,
+        "runs_per_offer": RUNS_PER_OFFER,
+        "timestamp": start_time.isoformat(timespec="seconds"),
+    },
+    "offers": offers,
+    "summary": {
+        "f1_mean": mean(offer_means),
+        "failed_runs": sum(o["summary"]["failed_runs"] for o in offers.values()),
+    },
+}
+
+result_name = f"{prompt_version}_{start_time.strftime('%Y-%m-%d_%H-%M')}"
+create_json_file(result_name, results)
+print(f"Results saved to results/{result_name}.json")
