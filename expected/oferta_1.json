@@ -4,7 +4,6 @@
     "required_skills": [
         "Conversational English",
         "AWS networking",
-        "AWS",
         "EC2",
         "S3",
         "IAM",
@@ -28,6 +27,7 @@
         "GitHub",
         "Bitbucket",
         "Jira",
+        "Containerized workloads",
         "Snyk",
         "Trivy",
         "Checkov",
@@ -41,8 +41,9 @@
         "Amazon GuardDuty",
         "Database architectures",
         "Data pipeline tools",
-        "Analytical skills",
-        "Communication skills"
+        "Analytical thinking",
+        "Communication",
+        "Collaboration"
     ],
     "nice_to_have": [
         "AI workloads on AWS",
