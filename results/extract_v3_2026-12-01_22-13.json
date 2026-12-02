@@ -1,0 +1,781 @@
+{
+    "metadata": {
+        "prompt_version": "extract_v3",
+        "model": "gemini-3.1-flash-lite",
+        "runs_per_offer": 3,
+        "timestamp": "2026-12-01T22:13:05"
+    },
+    "offers": {
+        "oferta_1": {
+            "runs": [
+                {
+                    "precision": 0.8846153846153846,
+                    "recall": 0.5476190476190477,
+                    "f1": 0.6764705882352942,
+                    "false_positives": [
+                        "english",
+                        "analytical",
+                        "aws"
+                    ],
+                    "false_negatives": [
+                        "github actions",
+                        "bash",
+                        "amazon guardduty",
+                        "checkov",
+                        "bitbucket",
+                        "amazon inspector",
+                        "eks",
+                        "collaboration",
+                        "chef",
+                        "conversational english",
+                        "powershell",
+                        "trivy",
+                        "aws networking",
+                        "aws cloudformation",
+                        "database architectures",
+                        "containerized workloads",
+                        "analytical thinking",
+                        "data pipeline tools",
+                        "puppet"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.75,
+                        "recall": 0.42857142857142855,
+                        "f1": 0.5454545454545454,
+                        "false_positives": [
+                            "ai"
+                        ],
+                        "false_negatives": [
+                            "machine learning workloads on aws",
+                            "aws config rules",
+                            "cloud cost optimization tools",
+                            "ai workloads on aws"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Data Platform Engineer",
+                            "expected": "Data Platform Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "GFT Technologies",
+                            "expected": "GFT Technologies",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.8846153846153846,
+                    "recall": 0.5476190476190477,
+                    "f1": 0.6764705882352942,
+                    "false_positives": [
+                        "english",
+                        "analytical skills",
+                        "communication skills"
+                    ],
+                    "false_negatives": [
+                        "github actions",
+                        "bash",
+                        "amazon guardduty",
+                        "communication",
+                        "checkov",
+                        "bitbucket",
+                        "amazon inspector",
+                        "eks",
+                        "collaboration",
+                        "chef",
+                        "conversational english",
+                        "powershell",
+                        "trivy",
+                        "aws cloudformation",
+                        "database architectures",
+                        "containerized workloads",
+                        "analytical thinking",
+                        "data pipeline tools",
+                        "puppet"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.5,
+                        "recall": 0.42857142857142855,
+                        "f1": 0.46153846153846156,
+                        "false_positives": [
+                            "ai",
+                            "machine learning",
+                            "aws config"
+                        ],
+                        "false_negatives": [
+                            "machine learning workloads on aws",
+                            "aws config rules",
+                            "cloud cost optimization tools",
+                            "ai workloads on aws"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Data Platform Engineer",
+                            "expected": "Data Platform Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "GFT Technologies",
+                            "expected": "GFT Technologies",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.9047619047619048,
+                    "recall": 0.4523809523809524,
+                    "f1": 0.6031746031746031,
+                    "false_positives": [
+                        "english",
+                        "analytical"
+                    ],
+                    "false_negatives": [
+                        "github actions",
+                        "aws security hub",
+                        "dynatrace",
+                        "grafana",
+                        "bash",
+                        "amazon guardduty",
+                        "splunk",
+                        "checkov",
+                        "bitbucket",
+                        "amazon inspector",
+                        "eks",
+                        "collaboration",
+                        "chef",
+                        "conversational english",
+                        "powershell",
+                        "trivy",
+                        "aws cloudformation",
+                        "database architectures",
+                        "prometheus",
+                        "containerized workloads",
+                        "analytical thinking",
+                        "data pipeline tools",
+                        "puppet"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.75,
+                        "recall": 0.42857142857142855,
+                        "f1": 0.5454545454545454,
+                        "false_positives": [
+                            "ai"
+                        ],
+                        "false_negatives": [
+                            "machine learning workloads on aws",
+                            "aws config rules",
+                            "cloud cost optimization tools",
+                            "ai workloads on aws"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Data Platform Engineer",
+                            "expected": "Data Platform Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "GFT Technologies",
+                            "expected": "GFT Technologies",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.6520385932150639,
+                "f1_min": 0.6031746031746031,
+                "f1_max": 0.6764705882352942,
+                "failed_runs": 0
+            }
+        },
+        "oferta_2": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 0.75,
+                        "recall": 1.0,
+                        "f1": 0.8571428571428571,
+                        "false_positives": [
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Gini Talent",
+                            "expected": "Gini Talent",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 0.9166666666666666,
+                    "f1": 0.9565217391304348,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "english"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.25,
+                        "recall": 0.3333333333333333,
+                        "f1": 0.2857142857142857,
+                        "false_positives": [
+                            "backend",
+                            "agile",
+                            "frontend"
+                        ],
+                        "false_negatives": [
+                            "backend development frameworks",
+                            "frontend development frameworks"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Gini Talent",
+                            "expected": "Gini Talent",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.9090909090909091,
+                    "recall": 0.8333333333333334,
+                    "f1": 0.8695652173913043,
+                    "false_positives": [
+                        "analytical"
+                    ],
+                    "false_negatives": [
+                        "english",
+                        "analytical thinking"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.75,
+                        "recall": 1.0,
+                        "f1": 0.8571428571428571,
+                        "false_positives": [
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Gini Talent",
+                            "expected": "Gini Talent",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9420289855072465,
+                "f1_min": 0.8695652173913043,
+                "f1_max": 1.0,
+                "failed_runs": 0
+            }
+        },
+        "oferta_3": {
+            "runs": [
+                {
+                    "precision": 0.8,
+                    "recall": 0.7272727272727273,
+                    "f1": 0.7619047619047619,
+                    "false_positives": [
+                        ".net",
+                        "learning agility"
+                    ],
+                    "false_negatives": [
+                        "willingness to learn",
+                        "working in fast-paced environments",
+                        "microsoft .net"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BRG",
+                            "expected": "BRG",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.7,
+                    "recall": 0.6363636363636364,
+                    "f1": 0.6666666666666666,
+                    "false_positives": [
+                        "proactiveness",
+                        ".net",
+                        "learning agility"
+                    ],
+                    "false_negatives": [
+                        "willingness to learn",
+                        "initiative",
+                        "working in fast-paced environments",
+                        "microsoft .net"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BRG",
+                            "expected": "BRG",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.8,
+                    "recall": 0.7272727272727273,
+                    "f1": 0.7619047619047619,
+                    "false_positives": [
+                        "learning",
+                        ".net"
+                    ],
+                    "false_negatives": [
+                        "willingness to learn",
+                        "working in fast-paced environments",
+                        "microsoft .net"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BRG",
+                            "expected": "BRG",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.7301587301587301,
+                "f1_min": 0.6666666666666666,
+                "f1_max": 0.7619047619047619,
+                "failed_runs": 0
+            }
+        },
+        "oferta_4": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 0.9,
+                    "f1": 0.9473684210526315,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "json",
+                        "technical communication"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Generative AI Engineer / AI Engineer",
+                            "expected": "Generative AI Engineer / AI Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Nexacode",
+                            "expected": "Nexacode",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 0.9,
+                    "f1": 0.9473684210526315,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "json",
+                        "technical communication"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Generative AI Engineer / AI Engineer",
+                            "expected": "Generative AI Engineer / AI Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Nexacode",
+                            "expected": "Nexacode",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.9473684210526315,
+                    "recall": 0.9,
+                    "f1": 0.9230769230769231,
+                    "false_positives": [
+                        "technical explanation"
+                    ],
+                    "false_negatives": [
+                        "json",
+                        "technical communication"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Generative AI Engineer / AI Engineer",
+                            "expected": "Generative AI Engineer / AI Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Nexacode",
+                            "expected": "Nexacode",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9392712550607287,
+                "f1_min": 0.9230769230769231,
+                "f1_max": 0.9473684210526315,
+                "failed_runs": 0
+            }
+        },
+        "oferta_5": {
+            "runs": [
+                {
+                    "precision": 0.7857142857142857,
+                    "recall": 0.8461538461538461,
+                    "f1": 0.8148148148148148,
+                    "false_positives": [
+                        "elt",
+                        "pyspark",
+                        "etl"
+                    ],
+                    "false_negatives": [
+                        "etl/elt",
+                        "incident resolution"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.5384615384615384,
+                    "recall": 0.5384615384615384,
+                    "f1": 0.5384615384615384,
+                    "false_positives": [
+                        "documentaci\u00f3n t\u00e9cnica",
+                        "pipelines de datos",
+                        "reconciliaci\u00f3n de datos",
+                        "etl",
+                        "pyspark",
+                        "validaci\u00f3n de datos"
+                    ],
+                    "false_negatives": [
+                        "data reconciliation",
+                        "incident resolution",
+                        "data validation",
+                        "etl/elt",
+                        "data pipelines",
+                        "technical documentation"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                },
+                {
+                    "precision": 0.9090909090909091,
+                    "recall": 0.7692307692307693,
+                    "f1": 0.8333333333333334,
+                    "false_positives": [
+                        "pyspark"
+                    ],
+                    "false_negatives": [
+                        "data pipelines",
+                        "data reconciliation",
+                        "incident resolution"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.7288698955365622,
+                "f1_min": 0.5384615384615384,
+                "f1_max": 0.8333333333333334,
+                "failed_runs": 0
+            }
+        }
+    },
+    "summary": {
+        "f1_mean": 0.7984734918956663,
+        "failed_runs": 0
+    }
+}

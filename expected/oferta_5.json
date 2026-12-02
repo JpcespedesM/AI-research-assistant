@@ -3,8 +3,7 @@
     "enterprise": "not_specified",
     "required_skills": [
         "SQL",
-        "ETL",
-        "ELT",
+        "ETL/ELT",
         "Data pipelines",
         "Databricks",
         "Azure",
@@ -12,6 +11,7 @@
         "Delta Lake",
         "Lakeflow Declarative Pipelines",
         "Troubleshooting",
+        "Incident resolution",
         "Data validation",
         "Data reconciliation",
         "Technical documentation"
