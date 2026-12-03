@@ -1,0 +1,3611 @@
+{
+    "metadata": {
+        "dataset": "dev",
+        "prompt_version": "extract_v4",
+        "model": "gemini-3.1-flash-lite",
+        "runs_per_offer": 3,
+        "timestamp": "2026-12-02T14:46:12"
+    },
+    "offers": {
+        "samples/oferta_1": {
+            "runs": [
+                {
+                    "precision": 0.9473684210526315,
+                    "recall": 0.8571428571428571,
+                    "f1": 0.9,
+                    "false_positives": [
+                        "english",
+                        "aws"
+                    ],
+                    "false_negatives": [
+                        "conversational english",
+                        "containerized workloads",
+                        "collaboration",
+                        "database architectures",
+                        "aws networking",
+                        "data pipeline tools"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.5,
+                        "recall": 0.42857142857142855,
+                        "f1": 0.46153846153846156,
+                        "false_positives": [
+                            "ai",
+                            "machine learning",
+                            "aws config"
+                        ],
+                        "false_negatives": [
+                            "ai workloads on aws",
+                            "machine learning workloads on aws",
+                            "cloud cost optimization tools",
+                            "aws config rules"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Data Platform Engineer",
+                            "expected": "Data Platform Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "GFT Technologies",
+                            "expected": "GFT Technologies",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 44,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Data Platform Engineer",
+                        "enterprise": "GFT Technologies",
+                        "required_skills": [
+                            {
+                                "name": "English"
+                            },
+                            {
+                                "name": "AWS"
+                            },
+                            {
+                                "name": "EC2"
+                            },
+                            {
+                                "name": "S3"
+                            },
+                            {
+                                "name": "IAM"
+                            },
+                            {
+                                "name": "VPC"
+                            },
+                            {
+                                "name": "Lambda"
+                            },
+                            {
+                                "name": "CloudTrail"
+                            },
+                            {
+                                "name": "CloudWatch"
+                            },
+                            {
+                                "name": "ECS"
+                            },
+                            {
+                                "name": "EKS"
+                            },
+                            {
+                                "name": "RDS"
+                            },
+                            {
+                                "name": "Terraform"
+                            },
+                            {
+                                "name": "AWS CloudFormation"
+                            },
+                            {
+                                "name": "Ansible"
+                            },
+                            {
+                                "name": "Chef"
+                            },
+                            {
+                                "name": "Puppet"
+                            },
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "Bash"
+                            },
+                            {
+                                "name": "PowerShell"
+                            },
+                            {
+                                "name": "Jenkins"
+                            },
+                            {
+                                "name": "GitHub Actions"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Bitbucket"
+                            },
+                            {
+                                "name": "Jira"
+                            },
+                            {
+                                "name": "Snyk"
+                            },
+                            {
+                                "name": "Trivy"
+                            },
+                            {
+                                "name": "Checkov"
+                            },
+                            {
+                                "name": "Amazon Inspector"
+                            },
+                            {
+                                "name": "ELK Stack"
+                            },
+                            {
+                                "name": "Prometheus"
+                            },
+                            {
+                                "name": "Grafana"
+                            },
+                            {
+                                "name": "Dynatrace"
+                            },
+                            {
+                                "name": "Splunk"
+                            },
+                            {
+                                "name": "AWS Security Hub"
+                            },
+                            {
+                                "name": "Amazon GuardDuty"
+                            },
+                            {
+                                "name": "Analytical skills"
+                            },
+                            {
+                                "name": "Communication skills"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "AI"
+                            },
+                            {
+                                "name": "Machine learning"
+                            },
+                            {
+                                "name": "FinOps"
+                            },
+                            {
+                                "name": "Open Policy Agent"
+                            },
+                            {
+                                "name": "AWS Config"
+                            },
+                            {
+                                "name": "GitOps"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.9736842105263158,
+                    "recall": 0.8809523809523809,
+                    "f1": 0.925,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "conversational english",
+                        "containerized workloads",
+                        "collaboration",
+                        "database architectures",
+                        "data pipeline tools"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.5,
+                        "recall": 0.42857142857142855,
+                        "f1": 0.46153846153846156,
+                        "false_positives": [
+                            "ai",
+                            "machine learning",
+                            "aws config"
+                        ],
+                        "false_negatives": [
+                            "ai workloads on aws",
+                            "machine learning workloads on aws",
+                            "cloud cost optimization tools",
+                            "aws config rules"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Data Platform Engineer",
+                            "expected": "Data Platform Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "GFT Technologies",
+                            "expected": "GFT Technologies",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 44,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Data Platform Engineer",
+                        "enterprise": "GFT Technologies",
+                        "required_skills": [
+                            {
+                                "name": "English"
+                            },
+                            {
+                                "name": "AWS networking"
+                            },
+                            {
+                                "name": "EC2"
+                            },
+                            {
+                                "name": "S3"
+                            },
+                            {
+                                "name": "IAM"
+                            },
+                            {
+                                "name": "VPC"
+                            },
+                            {
+                                "name": "Lambda"
+                            },
+                            {
+                                "name": "CloudTrail"
+                            },
+                            {
+                                "name": "CloudWatch"
+                            },
+                            {
+                                "name": "ECS"
+                            },
+                            {
+                                "name": "EKS"
+                            },
+                            {
+                                "name": "RDS"
+                            },
+                            {
+                                "name": "Terraform"
+                            },
+                            {
+                                "name": "AWS CloudFormation"
+                            },
+                            {
+                                "name": "Ansible"
+                            },
+                            {
+                                "name": "Chef"
+                            },
+                            {
+                                "name": "Puppet"
+                            },
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "Bash"
+                            },
+                            {
+                                "name": "PowerShell"
+                            },
+                            {
+                                "name": "Jenkins"
+                            },
+                            {
+                                "name": "GitHub Actions"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Bitbucket"
+                            },
+                            {
+                                "name": "Jira"
+                            },
+                            {
+                                "name": "Snyk"
+                            },
+                            {
+                                "name": "Trivy"
+                            },
+                            {
+                                "name": "Checkov"
+                            },
+                            {
+                                "name": "Amazon Inspector"
+                            },
+                            {
+                                "name": "ELK Stack"
+                            },
+                            {
+                                "name": "Prometheus"
+                            },
+                            {
+                                "name": "Grafana"
+                            },
+                            {
+                                "name": "Dynatrace"
+                            },
+                            {
+                                "name": "Splunk"
+                            },
+                            {
+                                "name": "AWS Security Hub"
+                            },
+                            {
+                                "name": "Amazon GuardDuty"
+                            },
+                            {
+                                "name": "Analytical skills"
+                            },
+                            {
+                                "name": "Communication"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "AI"
+                            },
+                            {
+                                "name": "Machine learning"
+                            },
+                            {
+                                "name": "FinOps"
+                            },
+                            {
+                                "name": "Open Policy Agent"
+                            },
+                            {
+                                "name": "AWS Config"
+                            },
+                            {
+                                "name": "GitOps"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.8837209302325582,
+                    "recall": 0.9047619047619048,
+                    "f1": 0.8941176470588236,
+                    "false_positives": [
+                        "simplicity",
+                        "containerization",
+                        "database architecture",
+                        "maintainability",
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "conversational english",
+                        "containerized workloads",
+                        "collaboration",
+                        "database architectures"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.5,
+                        "recall": 0.42857142857142855,
+                        "f1": 0.46153846153846156,
+                        "false_positives": [
+                            "ai",
+                            "machine learning",
+                            "aws config"
+                        ],
+                        "false_negatives": [
+                            "ai workloads on aws",
+                            "machine learning workloads on aws",
+                            "cloud cost optimization tools",
+                            "aws config rules"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Data Platform Engineer",
+                            "expected": "Data Platform Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "GFT Technologies",
+                            "expected": "GFT Technologies",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 49,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Data Platform Engineer",
+                        "enterprise": "GFT Technologies",
+                        "required_skills": [
+                            {
+                                "name": "English"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "AWS networking"
+                            },
+                            {
+                                "name": "EC2"
+                            },
+                            {
+                                "name": "S3"
+                            },
+                            {
+                                "name": "IAM"
+                            },
+                            {
+                                "name": "VPC"
+                            },
+                            {
+                                "name": "Lambda"
+                            },
+                            {
+                                "name": "CloudTrail"
+                            },
+                            {
+                                "name": "CloudWatch"
+                            },
+                            {
+                                "name": "ECS"
+                            },
+                            {
+                                "name": "EKS"
+                            },
+                            {
+                                "name": "RDS"
+                            },
+                            {
+                                "name": "Terraform"
+                            },
+                            {
+                                "name": "AWS CloudFormation"
+                            },
+                            {
+                                "name": "Ansible"
+                            },
+                            {
+                                "name": "Chef"
+                            },
+                            {
+                                "name": "Puppet"
+                            },
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "Bash"
+                            },
+                            {
+                                "name": "PowerShell"
+                            },
+                            {
+                                "name": "Jenkins"
+                            },
+                            {
+                                "name": "GitHub Actions"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Bitbucket"
+                            },
+                            {
+                                "name": "Jira"
+                            },
+                            {
+                                "name": "Containerization"
+                            },
+                            {
+                                "name": "Snyk"
+                            },
+                            {
+                                "name": "Trivy"
+                            },
+                            {
+                                "name": "Checkov"
+                            },
+                            {
+                                "name": "Amazon Inspector"
+                            },
+                            {
+                                "name": "ELK Stack"
+                            },
+                            {
+                                "name": "Prometheus"
+                            },
+                            {
+                                "name": "Grafana"
+                            },
+                            {
+                                "name": "Dynatrace"
+                            },
+                            {
+                                "name": "Splunk"
+                            },
+                            {
+                                "name": "AWS Security Hub"
+                            },
+                            {
+                                "name": "Amazon GuardDuty"
+                            },
+                            {
+                                "name": "Database architecture"
+                            },
+                            {
+                                "name": "Data pipeline tools"
+                            },
+                            {
+                                "name": "Analytical"
+                            },
+                            {
+                                "name": "Simplicity"
+                            },
+                            {
+                                "name": "Maintainability"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "AI"
+                            },
+                            {
+                                "name": "Machine learning"
+                            },
+                            {
+                                "name": "FinOps"
+                            },
+                            {
+                                "name": "Open Policy Agent"
+                            },
+                            {
+                                "name": "AWS Config"
+                            },
+                            {
+                                "name": "GitOps"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9063725490196078,
+                "f1_min": 0.8941176470588236,
+                "f1_max": 0.925,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 137,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples/oferta_2": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 0.75,
+                        "recall": 1.0,
+                        "f1": 0.8571428571428571,
+                        "false_positives": [
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Gini Talent",
+                            "expected": "Gini Talent",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 16,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Junior Software Engineer",
+                        "enterprise": "Gini Talent",
+                        "required_skills": [
+                            {
+                                "name": "Java"
+                            },
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "C#"
+                            },
+                            {
+                                "name": "Databases"
+                            },
+                            {
+                                "name": "REST APIs"
+                            },
+                            {
+                                "name": "Git"
+                            },
+                            {
+                                "name": "Analytical"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Teamwork"
+                            },
+                            {
+                                "name": "English"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Frontend development frameworks"
+                            },
+                            {
+                                "name": "Backend development frameworks"
+                            },
+                            {
+                                "name": "Cloud technologies"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "junior"
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 0.75,
+                        "recall": 1.0,
+                        "f1": 0.8571428571428571,
+                        "false_positives": [
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Gini Talent",
+                            "expected": "Gini Talent",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 16,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Junior Software Engineer",
+                        "enterprise": "Gini Talent",
+                        "required_skills": [
+                            {
+                                "name": "Java"
+                            },
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "C#"
+                            },
+                            {
+                                "name": "Databases"
+                            },
+                            {
+                                "name": "REST APIs"
+                            },
+                            {
+                                "name": "Git"
+                            },
+                            {
+                                "name": "Analytical"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Teamwork"
+                            },
+                            {
+                                "name": "English"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Frontend development frameworks"
+                            },
+                            {
+                                "name": "Backend development frameworks"
+                            },
+                            {
+                                "name": "Cloud technologies"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "junior"
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 0.75,
+                        "recall": 1.0,
+                        "f1": 0.8571428571428571,
+                        "false_positives": [
+                            "agile methodologies"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Gini Talent",
+                            "expected": "Gini Talent",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 16,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Junior Software Engineer",
+                        "enterprise": "Gini Talent",
+                        "required_skills": [
+                            {
+                                "name": "Java"
+                            },
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "C#"
+                            },
+                            {
+                                "name": "Databases"
+                            },
+                            {
+                                "name": "REST APIs"
+                            },
+                            {
+                                "name": "Git"
+                            },
+                            {
+                                "name": "Analytical skills"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Teamwork"
+                            },
+                            {
+                                "name": "English"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Frontend development frameworks"
+                            },
+                            {
+                                "name": "Backend development frameworks"
+                            },
+                            {
+                                "name": "Cloud technologies"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "junior"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 1.0,
+                "f1_min": 1.0,
+                "f1_max": 1.0,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 48,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples/oferta_3": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 0.9090909090909091,
+                    "f1": 0.9523809523809523,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "working in fast-paced environments"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BRG",
+                            "expected": "BRG",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 23,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Junior Software Engineer",
+                        "enterprise": "BRG",
+                        "required_skills": [
+                            {
+                                "name": ".NET"
+                            },
+                            {
+                                "name": "C#"
+                            },
+                            {
+                                "name": "PowerShell"
+                            },
+                            {
+                                "name": "Verbal communication"
+                            },
+                            {
+                                "name": "Written communication"
+                            },
+                            {
+                                "name": "Collaboration"
+                            },
+                            {
+                                "name": "Prioritization"
+                            },
+                            {
+                                "name": "Adaptability"
+                            },
+                            {
+                                "name": "Desire to learn"
+                            },
+                            {
+                                "name": "Openness to feedback"
+                            },
+                            {
+                                "name": "Initiative"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "AI-assisted development tools"
+                            },
+                            {
+                                "name": "APIs"
+                            },
+                            {
+                                "name": "SQL Server"
+                            },
+                            {
+                                "name": "REST"
+                            },
+                            {
+                                "name": "SOAP"
+                            },
+                            {
+                                "name": "JSON"
+                            },
+                            {
+                                "name": "XML"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "HTML"
+                            },
+                            {
+                                "name": "CSS"
+                            },
+                            {
+                                "name": "Angular"
+                            },
+                            {
+                                "name": "Workday"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "junior"
+                    }
+                },
+                {
+                    "precision": 0.9,
+                    "recall": 0.8181818181818182,
+                    "f1": 0.8571428571428571,
+                    "false_positives": [
+                        "proactiveness"
+                    ],
+                    "false_negatives": [
+                        "working in fast-paced environments",
+                        "initiative"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BRG",
+                            "expected": "BRG",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 22,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Junior Software Engineer",
+                        "enterprise": "BRG",
+                        "required_skills": [
+                            {
+                                "name": ".NET"
+                            },
+                            {
+                                "name": "C#"
+                            },
+                            {
+                                "name": "PowerShell"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Collaboration"
+                            },
+                            {
+                                "name": "Prioritization"
+                            },
+                            {
+                                "name": "Adaptability"
+                            },
+                            {
+                                "name": "Willingness to learn"
+                            },
+                            {
+                                "name": "Openness to feedback"
+                            },
+                            {
+                                "name": "Proactiveness"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "AI-assisted development tools"
+                            },
+                            {
+                                "name": "APIs"
+                            },
+                            {
+                                "name": "SQL Server"
+                            },
+                            {
+                                "name": "REST"
+                            },
+                            {
+                                "name": "SOAP"
+                            },
+                            {
+                                "name": "JSON"
+                            },
+                            {
+                                "name": "XML"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "HTML"
+                            },
+                            {
+                                "name": "CSS"
+                            },
+                            {
+                                "name": "Angular"
+                            },
+                            {
+                                "name": "Workday"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "junior"
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 0.8181818181818182,
+                    "f1": 0.9,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "working in fast-paced environments",
+                        "microsoft .net"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Junior Software Engineer",
+                            "expected": "Junior Software Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BRG",
+                            "expected": "BRG",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 21,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Junior Software Engineer",
+                        "enterprise": "BRG",
+                        "required_skills": [
+                            {
+                                "name": "C#"
+                            },
+                            {
+                                "name": "PowerShell"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Collaboration"
+                            },
+                            {
+                                "name": "Prioritization"
+                            },
+                            {
+                                "name": "Adaptability"
+                            },
+                            {
+                                "name": "Willingness to learn"
+                            },
+                            {
+                                "name": "Openness to feedback"
+                            },
+                            {
+                                "name": "Initiative"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "AI-assisted development tools"
+                            },
+                            {
+                                "name": "APIs"
+                            },
+                            {
+                                "name": "SQL Server"
+                            },
+                            {
+                                "name": "REST"
+                            },
+                            {
+                                "name": "SOAP"
+                            },
+                            {
+                                "name": "JSON"
+                            },
+                            {
+                                "name": "XML"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "HTML"
+                            },
+                            {
+                                "name": "CSS"
+                            },
+                            {
+                                "name": "Angular"
+                            },
+                            {
+                                "name": "Workday"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "junior"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9031746031746032,
+                "f1_min": 0.8571428571428571,
+                "f1_max": 0.9523809523809523,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 66,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples/oferta_4": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 0.95,
+                    "f1": 0.9743589743589743,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "technical communication"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Generative AI Engineer / AI Engineer",
+                            "expected": "Generative AI Engineer / AI Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Nexacode",
+                            "expected": "Nexacode",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 25,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Generative AI Engineer / AI Engineer",
+                        "enterprise": "Nexacode",
+                        "required_skills": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JSON"
+                            },
+                            {
+                                "name": "REST APIs"
+                            },
+                            {
+                                "name": "LLMs"
+                            },
+                            {
+                                "name": "Prompt design"
+                            },
+                            {
+                                "name": "Tokens"
+                            },
+                            {
+                                "name": "Embeddings"
+                            },
+                            {
+                                "name": "Vector search"
+                            },
+                            {
+                                "name": "RAG"
+                            },
+                            {
+                                "name": "Git"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Testing"
+                            },
+                            {
+                                "name": "Debugging"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Collaboration"
+                            },
+                            {
+                                "name": "Curiosity"
+                            },
+                            {
+                                "name": "Willingness to learn"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Tool calling"
+                            },
+                            {
+                                "name": "AI agents"
+                            },
+                            {
+                                "name": "FastAPI"
+                            },
+                            {
+                                "name": "Vector databases"
+                            },
+                            {
+                                "name": "Cloud platforms"
+                            },
+                            {
+                                "name": "Application deployment"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "junior"
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 0.95,
+                    "f1": 0.9743589743589743,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "technical communication"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Entry-Level Generative AI Engineer / AI Engineer",
+                            "expected": "Generative AI Engineer / AI Engineer",
+                            "correct": false
+                        },
+                        "enterprise": {
+                            "predicted": "Nexacode",
+                            "expected": "Nexacode",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 25,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Entry-Level Generative AI Engineer / AI Engineer",
+                        "enterprise": "Nexacode",
+                        "required_skills": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JSON"
+                            },
+                            {
+                                "name": "REST APIs"
+                            },
+                            {
+                                "name": "LLMs"
+                            },
+                            {
+                                "name": "Prompt design"
+                            },
+                            {
+                                "name": "Tokens"
+                            },
+                            {
+                                "name": "Embeddings"
+                            },
+                            {
+                                "name": "Vector search"
+                            },
+                            {
+                                "name": "RAG"
+                            },
+                            {
+                                "name": "Git"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Testing"
+                            },
+                            {
+                                "name": "Debugging"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Collaboration"
+                            },
+                            {
+                                "name": "Curiosity"
+                            },
+                            {
+                                "name": "Willingness to learn"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Tool calling"
+                            },
+                            {
+                                "name": "AI agents"
+                            },
+                            {
+                                "name": "FastAPI"
+                            },
+                            {
+                                "name": "Vector databases"
+                            },
+                            {
+                                "name": "Cloud platforms"
+                            },
+                            {
+                                "name": "Application deployment"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "junior"
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 0.95,
+                    "f1": 0.9743589743589743,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "tokens"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Entry-Level Generative AI Engineer / AI Engineer",
+                            "expected": "Generative AI Engineer / AI Engineer",
+                            "correct": false
+                        },
+                        "enterprise": {
+                            "predicted": "Nexacode",
+                            "expected": "Nexacode",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "junior",
+                            "expected": "junior",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 25,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Entry-Level Generative AI Engineer / AI Engineer",
+                        "enterprise": "Nexacode",
+                        "required_skills": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JSON"
+                            },
+                            {
+                                "name": "REST APIs"
+                            },
+                            {
+                                "name": "LLMs"
+                            },
+                            {
+                                "name": "Prompt design"
+                            },
+                            {
+                                "name": "Embeddings"
+                            },
+                            {
+                                "name": "Vector search"
+                            },
+                            {
+                                "name": "RAG"
+                            },
+                            {
+                                "name": "Git"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Testing"
+                            },
+                            {
+                                "name": "Debugging"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            },
+                            {
+                                "name": "Technical communication"
+                            },
+                            {
+                                "name": "Communication"
+                            },
+                            {
+                                "name": "Collaboration"
+                            },
+                            {
+                                "name": "Curiosity"
+                            },
+                            {
+                                "name": "Willingness to learn"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Tool calling"
+                            },
+                            {
+                                "name": "AI agents"
+                            },
+                            {
+                                "name": "FastAPI"
+                            },
+                            {
+                                "name": "Vector databases"
+                            },
+                            {
+                                "name": "Cloud platforms"
+                            },
+                            {
+                                "name": "Application deployment"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "junior"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9743589743589743,
+                "f1_min": 0.9743589743589743,
+                "f1_max": 0.9743589743589743,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 75,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples/oferta_5": {
+            "runs": [
+                {
+                    "precision": 0.8461538461538461,
+                    "recall": 0.8461538461538461,
+                    "f1": 0.8461538461538461,
+                    "false_positives": [
+                        "elt",
+                        "etl"
+                    ],
+                    "false_negatives": [
+                        "incident resolution",
+                        "etl/elt"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 17,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "not_specified",
+                        "required_skills": [
+                            {
+                                "name": "SQL"
+                            },
+                            {
+                                "name": "ETL"
+                            },
+                            {
+                                "name": "ELT"
+                            },
+                            {
+                                "name": "Data pipelines"
+                            },
+                            {
+                                "name": "Databricks"
+                            },
+                            {
+                                "name": "Azure"
+                            },
+                            {
+                                "name": "Apache Spark"
+                            },
+                            {
+                                "name": "PySpark"
+                            },
+                            {
+                                "name": "Delta Lake"
+                            },
+                            {
+                                "name": "Delta Tables"
+                            },
+                            {
+                                "name": "Lakeflow Declarative Pipelines"
+                            },
+                            {
+                                "name": "Delta Live Tables"
+                            },
+                            {
+                                "name": "DLT"
+                            },
+                            {
+                                "name": "Troubleshooting"
+                            },
+                            {
+                                "name": "Data validation"
+                            },
+                            {
+                                "name": "Data reconciliation"
+                            },
+                            {
+                                "name": "Technical documentation"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.8333333333333334,
+                    "recall": 0.7692307692307693,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "elt",
+                        "etl"
+                    ],
+                    "false_negatives": [
+                        "incident resolution",
+                        "etl/elt",
+                        "data pipelines"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 14,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "not_specified",
+                        "required_skills": [
+                            {
+                                "name": "SQL"
+                            },
+                            {
+                                "name": "ETL"
+                            },
+                            {
+                                "name": "ELT"
+                            },
+                            {
+                                "name": "Databricks"
+                            },
+                            {
+                                "name": "Azure"
+                            },
+                            {
+                                "name": "Apache Spark"
+                            },
+                            {
+                                "name": "PySpark"
+                            },
+                            {
+                                "name": "Delta Lake"
+                            },
+                            {
+                                "name": "Delta Tables"
+                            },
+                            {
+                                "name": "Lakeflow Declarative Pipelines"
+                            },
+                            {
+                                "name": "Troubleshooting"
+                            },
+                            {
+                                "name": "Data validation"
+                            },
+                            {
+                                "name": "Data reconciliation"
+                            },
+                            {
+                                "name": "Technical documentation"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.8461538461538461,
+                    "recall": 0.8461538461538461,
+                    "f1": 0.8461538461538461,
+                    "false_positives": [
+                        "elt",
+                        "etl"
+                    ],
+                    "false_negatives": [
+                        "incident resolution",
+                        "etl/elt"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 17,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "not_specified",
+                        "required_skills": [
+                            {
+                                "name": "SQL"
+                            },
+                            {
+                                "name": "ETL"
+                            },
+                            {
+                                "name": "ELT"
+                            },
+                            {
+                                "name": "Data pipelines"
+                            },
+                            {
+                                "name": "Databricks"
+                            },
+                            {
+                                "name": "Azure"
+                            },
+                            {
+                                "name": "Apache Spark"
+                            },
+                            {
+                                "name": "PySpark"
+                            },
+                            {
+                                "name": "Delta Lake"
+                            },
+                            {
+                                "name": "Delta Tables"
+                            },
+                            {
+                                "name": "Lakeflow Declarative Pipelines"
+                            },
+                            {
+                                "name": "Delta Live Tables"
+                            },
+                            {
+                                "name": "DLT"
+                            },
+                            {
+                                "name": "Troubleshooting"
+                            },
+                            {
+                                "name": "Data validation"
+                            },
+                            {
+                                "name": "Data reconciliation"
+                            },
+                            {
+                                "name": "Technical documentation"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.8307692307692308,
+                "f1_min": 0.8,
+                "f1_max": 0.8461538461538461,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 48,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples_test/oferta_1": {
+            "runs": [
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "ux",
+                        "health sector knowledge",
+                        "agile methodologies",
+                        "pmi"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "not_specified",
+                        "required_skills": [
+                            {
+                                "name": "PMI"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            },
+                            {
+                                "name": "UX"
+                            },
+                            {
+                                "name": "Software development"
+                            },
+                            {
+                                "name": "Systems integration"
+                            },
+                            {
+                                "name": "Process modeling"
+                            },
+                            {
+                                "name": "Health sector knowledge"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "healthcare sector knowledge",
+                        "ux",
+                        "agile methodologies",
+                        "pmi"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "not_specified",
+                        "required_skills": [
+                            {
+                                "name": "PMI"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            },
+                            {
+                                "name": "UX"
+                            },
+                            {
+                                "name": "Software development"
+                            },
+                            {
+                                "name": "Systems integration"
+                            },
+                            {
+                                "name": "Process modeling"
+                            },
+                            {
+                                "name": "Healthcare sector knowledge"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.42857142857142855,
+                    "recall": 0.75,
+                    "f1": 0.5454545454545454,
+                    "false_positives": [
+                        "healthcare sector knowledge",
+                        "ux",
+                        "agile methodologies",
+                        "pmi"
+                    ],
+                    "false_negatives": [
+                        "user experience"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "not_specified",
+                        "required_skills": [
+                            {
+                                "name": "PMI"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            },
+                            {
+                                "name": "UX"
+                            },
+                            {
+                                "name": "Software development"
+                            },
+                            {
+                                "name": "Systems integration"
+                            },
+                            {
+                                "name": "Process modeling"
+                            },
+                            {
+                                "name": "Healthcare sector knowledge"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.5454545454545454,
+                "f1_min": 0.5454545454545454,
+                "f1_max": 0.5454545454545454,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 21,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples_test/oferta_2": {
+            "runs": [
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 12,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Machine Learning Engineer",
+                        "enterprise": "Cuesta Partners",
+                        "required_skills": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "TensorFlow"
+                            },
+                            {
+                                "name": "PyTorch"
+                            },
+                            {
+                                "name": "scikit-learn"
+                            },
+                            {
+                                "name": "Algorithms"
+                            },
+                            {
+                                "name": "Statistics"
+                            },
+                            {
+                                "name": "Machine learning techniques"
+                            },
+                            {
+                                "name": "AWS"
+                            },
+                            {
+                                "name": "GCP"
+                            },
+                            {
+                                "name": "Azure"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Collaboration"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": false,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 0.75,
+                    "f1": 0.8571428571428571,
+                    "false_positives": [],
+                    "false_negatives": [
+                        "machine learning techniques",
+                        "algorithms",
+                        "statistics"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 9,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Machine Learning Engineer",
+                        "enterprise": "Cuesta Partners",
+                        "required_skills": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "TensorFlow"
+                            },
+                            {
+                                "name": "PyTorch"
+                            },
+                            {
+                                "name": "scikit-learn"
+                            },
+                            {
+                                "name": "AWS"
+                            },
+                            {
+                                "name": "GCP"
+                            },
+                            {
+                                "name": "Azure"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Collaboration"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": false,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "false_positives": [],
+                    "false_negatives": [],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Machine Learning Engineer",
+                            "expected": "Machine Learning Engineer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Cuesta Partners",
+                            "expected": "Cuesta Partners",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": false,
+                            "expected": false,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 12,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Machine Learning Engineer",
+                        "enterprise": "Cuesta Partners",
+                        "required_skills": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "TensorFlow"
+                            },
+                            {
+                                "name": "PyTorch"
+                            },
+                            {
+                                "name": "scikit-learn"
+                            },
+                            {
+                                "name": "Algorithms"
+                            },
+                            {
+                                "name": "Statistics"
+                            },
+                            {
+                                "name": "Machine learning techniques"
+                            },
+                            {
+                                "name": "AWS"
+                            },
+                            {
+                                "name": "GCP"
+                            },
+                            {
+                                "name": "Azure"
+                            },
+                            {
+                                "name": "Problem-solving"
+                            },
+                            {
+                                "name": "Collaboration"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": false,
+                        "seniority": "not_specified"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9523809523809524,
+                "f1_min": 0.8571428571428571,
+                "f1_max": 1.0,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 33,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples_test/oferta_3": {
+            "runs": [
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "smart contracts",
+                        "advanced english"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Blockchain Developer",
+                        "enterprise": "BairesDev",
+                        "required_skills": [
+                            {
+                                "name": "Ethereum"
+                            },
+                            {
+                                "name": "Solidity"
+                            },
+                            {
+                                "name": "Node.js"
+                            },
+                            {
+                                "name": "Cryptography"
+                            },
+                            {
+                                "name": "Wallets"
+                            },
+                            {
+                                "name": "Decentralized application design"
+                            },
+                            {
+                                "name": "English"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": true,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "smart contracts",
+                        "advanced english"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Blockchain Developer",
+                        "enterprise": "BairesDev",
+                        "required_skills": [
+                            {
+                                "name": "Ethereum"
+                            },
+                            {
+                                "name": "Solidity"
+                            },
+                            {
+                                "name": "Node.js"
+                            },
+                            {
+                                "name": "Cryptography"
+                            },
+                            {
+                                "name": "Wallets"
+                            },
+                            {
+                                "name": "Decentralized application design"
+                            },
+                            {
+                                "name": "English"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": true,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.8571428571428571,
+                    "recall": 0.75,
+                    "f1": 0.8,
+                    "false_positives": [
+                        "english"
+                    ],
+                    "false_negatives": [
+                        "smart contracts",
+                        "advanced english"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1,
+                        "recall": 1,
+                        "f1": 1,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Blockchain Developer",
+                            "expected": "Blockchain Developer",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "BairesDev",
+                            "expected": "BairesDev",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 7,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Blockchain Developer",
+                        "enterprise": "BairesDev",
+                        "required_skills": [
+                            {
+                                "name": "Ethereum"
+                            },
+                            {
+                                "name": "Solidity"
+                            },
+                            {
+                                "name": "Node.js"
+                            },
+                            {
+                                "name": "Cryptography"
+                            },
+                            {
+                                "name": "Wallets"
+                            },
+                            {
+                                "name": "Decentralized application design"
+                            },
+                            {
+                                "name": "English"
+                            }
+                        ],
+                        "nice_to_have": [],
+                        "remote": true,
+                        "seniority": "not_specified"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.8000000000000002,
+                "f1_min": 0.8,
+                "f1_max": 0.8,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 21,
+                "runs_with_spanish": 0
+            }
+        },
+        "samples_test/oferta_4": {
+            "runs": [
+                {
+                    "precision": 0.5714285714285714,
+                    "recall": 0.5,
+                    "f1": 0.5333333333333333,
+                    "false_positives": [
+                        "collaborative work",
+                        "clear communication",
+                        "collaborative tools",
+                        "continuous learning",
+                        "learning agility",
+                        "office software"
+                    ],
+                    "false_negatives": [
+                        "office tools",
+                        "databases",
+                        "willingness to learn",
+                        "communication",
+                        "collaboration tools",
+                        "results orientation",
+                        "working in dynamic environments",
+                        "collaboration"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.6666666666666666,
+                        "recall": 1.0,
+                        "f1": 0.8,
+                        "false_positives": [
+                            "agile methodologies",
+                            "github"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 20,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Aprendiz Universitario de TI",
+                        "enterprise": "Dropi",
+                        "required_skills": [
+                            {
+                                "name": "Programming logic"
+                            },
+                            {
+                                "name": "SQL"
+                            },
+                            {
+                                "name": "Office software"
+                            },
+                            {
+                                "name": "Collaborative tools"
+                            },
+                            {
+                                "name": "Learning agility"
+                            },
+                            {
+                                "name": "Curiosity"
+                            },
+                            {
+                                "name": "Continuous learning"
+                            },
+                            {
+                                "name": "Organization"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            },
+                            {
+                                "name": "Collaborative work"
+                            },
+                            {
+                                "name": "Proactiveness"
+                            },
+                            {
+                                "name": "Sense of urgency"
+                            },
+                            {
+                                "name": "Clear communication"
+                            },
+                            {
+                                "name": "Adaptability"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "Java"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            },
+                            {
+                                "name": "Project management tools"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.07692307692307693,
+                    "recall": 0.0625,
+                    "f1": 0.06896551724137931,
+                    "false_positives": [
+                        "curiosidad",
+                        "aprendizaje continuo",
+                        "adaptabilidad",
+                        "l\u00f3gica de programaci\u00f3n",
+                        "trabajo colaborativo",
+                        "herramientas ofim\u00e1ticas",
+                        "herramientas colaborativas",
+                        "proactividad",
+                        "sentido de urgencia",
+                        "atenci\u00f3n al detalle",
+                        "comunicaci\u00f3n clara",
+                        "organizaci\u00f3n"
+                    ],
+                    "false_negatives": [
+                        "office tools",
+                        "programming logic",
+                        "attention to detail",
+                        "databases",
+                        "willingness to learn",
+                        "communication",
+                        "collaboration tools",
+                        "results orientation",
+                        "organization",
+                        "working in dynamic environments",
+                        "adaptability",
+                        "collaboration",
+                        "curiosity",
+                        "proactiveness",
+                        "sense of urgency"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.5,
+                        "recall": 0.75,
+                        "f1": 0.6,
+                        "false_positives": [
+                            "metodolog\u00edas \u00e1giles",
+                            "herramientas de gesti\u00f3n de proyectos",
+                            "github"
+                        ],
+                        "false_negatives": [
+                            "project management tools"
+                        ]
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 14,
+                        "total": 19,
+                        "skills": [
+                            "L\u00f3gica de programaci\u00f3n",
+                            "Herramientas ofim\u00e1ticas",
+                            "Herramientas colaborativas",
+                            "Curiosidad",
+                            "Aprendizaje continuo",
+                            "Organizaci\u00f3n",
+                            "Atenci\u00f3n al detalle",
+                            "Trabajo colaborativo",
+                            "Proactividad",
+                            "Sentido de urgencia",
+                            "Comunicaci\u00f3n clara",
+                            "Adaptabilidad",
+                            "Metodolog\u00edas \u00e1giles",
+                            "Herramientas de gesti\u00f3n de proyectos"
+                        ]
+                    },
+                    "response": {
+                        "job_title": "Aprendiz Universitario de TI",
+                        "enterprise": "Dropi",
+                        "required_skills": [
+                            {
+                                "name": "L\u00f3gica de programaci\u00f3n"
+                            },
+                            {
+                                "name": "SQL"
+                            },
+                            {
+                                "name": "Herramientas ofim\u00e1ticas"
+                            },
+                            {
+                                "name": "Herramientas colaborativas"
+                            },
+                            {
+                                "name": "Curiosidad"
+                            },
+                            {
+                                "name": "Aprendizaje continuo"
+                            },
+                            {
+                                "name": "Organizaci\u00f3n"
+                            },
+                            {
+                                "name": "Atenci\u00f3n al detalle"
+                            },
+                            {
+                                "name": "Trabajo colaborativo"
+                            },
+                            {
+                                "name": "Proactividad"
+                            },
+                            {
+                                "name": "Sentido de urgencia"
+                            },
+                            {
+                                "name": "Comunicaci\u00f3n clara"
+                            },
+                            {
+                                "name": "Adaptabilidad"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "Java"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Metodolog\u00edas \u00e1giles"
+                            },
+                            {
+                                "name": "Herramientas de gesti\u00f3n de proyectos"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.6923076923076923,
+                    "recall": 0.5625,
+                    "f1": 0.6206896551724138,
+                    "false_positives": [
+                        "clear communication",
+                        "collaborative tools",
+                        "continuous learning",
+                        "office software"
+                    ],
+                    "false_negatives": [
+                        "office tools",
+                        "databases",
+                        "willingness to learn",
+                        "communication",
+                        "collaboration tools",
+                        "results orientation",
+                        "working in dynamic environments"
+                    ],
+                    "nice_to_have": {
+                        "precision": 0.6666666666666666,
+                        "recall": 1.0,
+                        "f1": 0.8,
+                        "false_positives": [
+                            "agile methodologies",
+                            "github"
+                        ],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "Aprendiz Universitario de TI",
+                            "expected": "Aprendiz Universitario de TI",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Dropi",
+                            "expected": "Dropi",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": null,
+                            "expected": null,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "Aprendiz Universitario de TI",
+                        "enterprise": "Dropi",
+                        "required_skills": [
+                            {
+                                "name": "Programming logic"
+                            },
+                            {
+                                "name": "SQL"
+                            },
+                            {
+                                "name": "Office software"
+                            },
+                            {
+                                "name": "Collaborative tools"
+                            },
+                            {
+                                "name": "Curiosity"
+                            },
+                            {
+                                "name": "Continuous learning"
+                            },
+                            {
+                                "name": "Organization"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            },
+                            {
+                                "name": "Collaboration"
+                            },
+                            {
+                                "name": "Proactiveness"
+                            },
+                            {
+                                "name": "Sense of urgency"
+                            },
+                            {
+                                "name": "Clear communication"
+                            },
+                            {
+                                "name": "Adaptability"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Python"
+                            },
+                            {
+                                "name": "JavaScript"
+                            },
+                            {
+                                "name": "Java"
+                            },
+                            {
+                                "name": "GitHub"
+                            },
+                            {
+                                "name": "Agile methodologies"
+                            },
+                            {
+                                "name": "Project management tools"
+                            }
+                        ],
+                        "remote": null,
+                        "seniority": "not_specified"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.4076628352490421,
+                "f1_min": 0.06896551724137931,
+                "f1_max": 0.6206896551724138,
+                "failed_runs": 0,
+                "spanish_skills": 14,
+                "raw_skills": 58,
+                "runs_with_spanish": 1
+            }
+        },
+        "samples_test/oferta_5": {
+            "runs": [
+                {
+                    "precision": 0.8888888888888888,
+                    "recall": 0.9411764705882353,
+                    "f1": 0.9142857142857143,
+                    "false_positives": [
+                        "can-do attitude",
+                        "positive mindset"
+                    ],
+                    "false_negatives": [
+                        "positive attitude"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "Bluelight Consulting",
+                        "required_skills": [
+                            {
+                                "name": "Laravel"
+                            },
+                            {
+                                "name": "Eloquent ORM"
+                            },
+                            {
+                                "name": "Laravel Authentication"
+                            },
+                            {
+                                "name": "Laravel Query Builder"
+                            },
+                            {
+                                "name": "Pest PHP"
+                            },
+                            {
+                                "name": "PHPUnit"
+                            },
+                            {
+                                "name": "Laravel Dusk"
+                            },
+                            {
+                                "name": "Playwright"
+                            },
+                            {
+                                "name": "Inertia.js"
+                            },
+                            {
+                                "name": "RESTful API"
+                            },
+                            {
+                                "name": "React"
+                            },
+                            {
+                                "name": "Vue.js"
+                            },
+                            {
+                                "name": "Laravel Livewire"
+                            },
+                            {
+                                "name": "Ownership"
+                            },
+                            {
+                                "name": "Commitment"
+                            },
+                            {
+                                "name": "Positive mindset"
+                            },
+                            {
+                                "name": "Can-do attitude"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Tailwind CSS"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.8888888888888888,
+                    "recall": 0.9411764705882353,
+                    "f1": 0.9142857142857143,
+                    "false_positives": [
+                        "can-do attitude",
+                        "positive mindset"
+                    ],
+                    "false_negatives": [
+                        "positive attitude"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "Bluelight Consulting",
+                        "required_skills": [
+                            {
+                                "name": "Laravel"
+                            },
+                            {
+                                "name": "Eloquent ORM"
+                            },
+                            {
+                                "name": "Laravel Authentication"
+                            },
+                            {
+                                "name": "Laravel Query Builder"
+                            },
+                            {
+                                "name": "Pest PHP"
+                            },
+                            {
+                                "name": "PHPUnit"
+                            },
+                            {
+                                "name": "Laravel Dusk"
+                            },
+                            {
+                                "name": "Playwright"
+                            },
+                            {
+                                "name": "Inertia.js"
+                            },
+                            {
+                                "name": "RESTful API"
+                            },
+                            {
+                                "name": "React"
+                            },
+                            {
+                                "name": "Vue.js"
+                            },
+                            {
+                                "name": "Laravel Livewire"
+                            },
+                            {
+                                "name": "Ownership"
+                            },
+                            {
+                                "name": "Commitment"
+                            },
+                            {
+                                "name": "Positive mindset"
+                            },
+                            {
+                                "name": "Can-do attitude"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Tailwind CSS"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "not_specified"
+                    }
+                },
+                {
+                    "precision": 0.8888888888888888,
+                    "recall": 0.9411764705882353,
+                    "f1": 0.9142857142857143,
+                    "false_positives": [
+                        "can-do attitude",
+                        "positive mindset"
+                    ],
+                    "false_negatives": [
+                        "positive attitude"
+                    ],
+                    "nice_to_have": {
+                        "precision": 1.0,
+                        "recall": 1.0,
+                        "f1": 1.0,
+                        "false_positives": [],
+                        "false_negatives": []
+                    },
+                    "fields": {
+                        "job_title": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "enterprise": {
+                            "predicted": "Bluelight Consulting",
+                            "expected": "Bluelight Consulting",
+                            "correct": true
+                        },
+                        "seniority": {
+                            "predicted": "not_specified",
+                            "expected": "not_specified",
+                            "correct": true
+                        },
+                        "remote": {
+                            "predicted": true,
+                            "expected": true,
+                            "correct": true
+                        }
+                    },
+                    "spanish_skills": {
+                        "count": 0,
+                        "total": 19,
+                        "skills": []
+                    },
+                    "response": {
+                        "job_title": "not_specified",
+                        "enterprise": "Bluelight Consulting",
+                        "required_skills": [
+                            {
+                                "name": "Laravel"
+                            },
+                            {
+                                "name": "Eloquent ORM"
+                            },
+                            {
+                                "name": "Laravel Authentication"
+                            },
+                            {
+                                "name": "Laravel Query Builder"
+                            },
+                            {
+                                "name": "Pest PHP"
+                            },
+                            {
+                                "name": "PHPUnit"
+                            },
+                            {
+                                "name": "Laravel Dusk"
+                            },
+                            {
+                                "name": "Playwright"
+                            },
+                            {
+                                "name": "Inertia.js"
+                            },
+                            {
+                                "name": "RESTful API"
+                            },
+                            {
+                                "name": "React"
+                            },
+                            {
+                                "name": "Vue.js"
+                            },
+                            {
+                                "name": "Laravel Livewire"
+                            },
+                            {
+                                "name": "Ownership"
+                            },
+                            {
+                                "name": "Commitment"
+                            },
+                            {
+                                "name": "Positive mindset"
+                            },
+                            {
+                                "name": "Can-do attitude"
+                            },
+                            {
+                                "name": "Attention to detail"
+                            }
+                        ],
+                        "nice_to_have": [
+                            {
+                                "name": "Tailwind CSS"
+                            }
+                        ],
+                        "remote": true,
+                        "seniority": "not_specified"
+                    }
+                }
+            ],
+            "summary": {
+                "f1_mean": 0.9142857142857143,
+                "f1_min": 0.9142857142857143,
+                "f1_max": 0.9142857142857143,
+                "failed_runs": 0,
+                "spanish_skills": 0,
+                "raw_skills": 57,
+                "runs_with_spanish": 0
+            }
+        }
+    },
+    "groups": {
+        "samples": {
+            "f1_mean": 0.9229350714644833,
+            "failed_runs": 0,
+            "spanish_skills": 0,
+            "raw_skills": 374,
+            "runs_with_spanish": 0
+        },
+        "samples_test": {
+            "f1_mean": 0.7239568094740509,
+            "failed_runs": 0,
+            "spanish_skills": 14,
+            "raw_skills": 190,
+            "runs_with_spanish": 1
+        }
+    },
+    "summary": {
+        "f1_mean": 0.823445940469267,
+        "failed_runs": 0,
+        "spanish_skills": 14,
+        "raw_skills": 564,
+        "runs_with_spanish": 1
+    }
+}
