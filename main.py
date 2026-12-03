@@ -1,3 +1,4 @@
+import argparse
 import os
 from datetime import datetime
 from dotenv import load_dotenv
@@ -9,8 +10,18 @@ import time
 
 load_dotenv()
 
-def open_json_file(filename):
-    with open(f"expected/{filename}.json", "r", encoding="utf-8") as f:
+TUNING = ("samples", "expected")
+NEW = ("samples_test", "expected_tests")
+DATASETS = {"tuning": [TUNING], "new": [NEW], "all": [TUNING, NEW]}
+
+def parse_args():
+    parser = argparse.ArgumentParser(description="Evaluate the job extraction prompt on a dataset.")
+    parser.add_argument("--dataset", choices=DATASETS, default="tuning",
+                        help="job offers to evaluate (default: %(default)s)")
+    return parser.parse_args()
+
+def open_json_file(directory, filename):
+    with open(f"{directory}/{filename}.json", "r", encoding="utf-8") as f:
         return json.load(f)
 
 def create_json_file(filename, data):
@@ -38,6 +49,18 @@ def compare_field(predicted, expected):
 def mean(values):
     return sum(values) / len(values) if values else None
 
+def summarize(offers):
+    summaries = [offer["summary"] for offer in offers]
+    return {
+        "f1_mean": mean([s["f1_mean"] for s in summaries if s["f1_mean"] is not None]),
+        **{
+            key: sum(s[key] for s in summaries)
+            for key in ("failed_runs", "spanish_skills", "raw_skills", "runs_with_spanish")
+        },
+    }
+
+args = parse_args()
+
 gemini_api_key = os.getenv("GEMINI_API_KEY")
 if gemini_api_key is None:
     raise ValueError("GEMINI_API_KEY environment variable is not set.")
@@ -52,11 +75,13 @@ start_time = datetime.now()
 offers = {}
 first_call = True
 
-for filename in sorted(os.listdir("samples")):
-    if filename.endswith(".txt"):
-        offer_name = filename[:-4]
-        prompt = open(f"samples/{filename}", "r", encoding="utf-8").read()
-        expected = open_json_file(offer_name)
+for samples_dir, expected_dir in DATASETS[args.dataset]:
+    for filename in sorted(os.listdir(samples_dir)):
+        if not filename.endswith(".txt"):
+            continue
+        offer_name = f"{samples_dir}/{filename[:-4]}"
+        prompt = open(f"{samples_dir}/{filename}", "r", encoding="utf-8").read()
+        expected = open_json_file(expected_dir, filename[:-4])
         expected_skills = expected["required_skills"]
 
         runs = []
@@ -83,6 +108,7 @@ for filename in sorted(os.listdir("samples")):
 
         f1_values = [r["f1"] for r in runs if "error" not in r]
         offers[offer_name] = {
+            "samples_dir": samples_dir,
             "runs": runs,
             "summary": {
                 "f1_mean": mean(f1_values),
@@ -95,27 +121,27 @@ for filename in sorted(os.listdir("samples")):
             },
         }
 
-offer_means = [o["summary"]["f1_mean"] for o in offers.values() if o["summary"]["f1_mean"] is not None]
-
 results = {
     "metadata": {
+        "dataset": args.dataset,
         "prompt_version": prompt_version,
         "model": used_model,
         "runs_per_offer": RUNS_PER_OFFER,
         "timestamp": start_time.isoformat(timespec="seconds"),
     },
     "offers": offers,
-    "summary": {
-        "f1_mean": mean(offer_means),
-        **{
-            key: sum(o["summary"][key] for o in offers.values())
-            for key in ("failed_runs", "spanish_skills", "raw_skills", "runs_with_spanish")
-        },
+    "summary": summarize(offers.values()),
+    "summary_by_directory": {
+        samples_dir: summarize([o for o in offers.values() if o["samples_dir"] == samples_dir])
+        for samples_dir, _ in DATASETS[args.dataset]
     },
 }
 
-result_name = f"{prompt_version}_{start_time.strftime('%Y-%m-%d_%H-%M')}"
+result_name = f"{prompt_version}_{args.dataset}_{start_time.strftime('%Y-%m-%d_%H-%M')}"
 create_json_file(result_name, results)
+for samples_dir, directory_summary in results["summary_by_directory"].items():
+    f1 = directory_summary["f1_mean"]
+    print(f"F1 {samples_dir}: " + ("no successful runs" if f1 is None else f"{f1:.2f}"))
 summary = results["summary"]
 print(f"Spanish skills before canonicalization: {summary['spanish_skills']}/{summary['raw_skills']} "
       f"(in {summary['runs_with_spanish']} runs)")
